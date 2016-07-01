@@ -2,4 +2,4 @@ Welcome to the giip wiki!
 
 
 == [[Other Languages]] ==
-{{:Languages}}
+{{:Other Languages}}
