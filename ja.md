@@ -8,6 +8,6 @@ Go to service Page : http://giip.littleworld.net
 
 ## [[API]]
 
-## [[システム運営ノーハウ]]
+## [[システム運営のコツ]]
 
 ## [[お問い合わせ]]
