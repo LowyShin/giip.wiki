@@ -14,6 +14,7 @@ Register manual giip agent to Linux server
 * make giipAgent.sh
  mkdir /usr/local/scripts
  vi /usr/local/scripts/giipAgent.sh
+* Copy script source
 ** Click giipAgentLinux02.sh from below logical server detail page
 ** Copy the text opened window
 ** Paste copied text into connected vi window
