@@ -27,3 +27,4 @@ You can get information the result of job to your mail.
 
 [[Register giipAgent on Linux]]
 
+## [[Join Partner]]
