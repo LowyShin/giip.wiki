@@ -20,6 +20,6 @@ Register manual giip agent to Linux server
 ### save and exit
 # Add crontab
  crontab -l
- (crontab -l ; echo "# 160701 Lowy, for giip")| crontab -
- (crontab -l ; echo "* * * * * bash --login -c 'sh /usr/local/scripts/giipAgent.sh'")| crontab -
- crontab -l
+(crontab -l ; echo "# 160701 Lowy, for giip")| crontab -
+(crontab -l ; echo "* * * * * bash --login -c 'sh /usr/local/scripts/giipAgent.sh'")| crontab -
+crontab -l
