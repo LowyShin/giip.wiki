@@ -1,4 +1,6 @@
-Go to service Page : http://giip.littleworld.net
+Go to giip service Page : http://giip.littleworld.net
+
+Sample automation scripts : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
 
 Other Languages
 
