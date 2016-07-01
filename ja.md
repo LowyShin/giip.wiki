@@ -10,3 +10,4 @@ Go to service Page : http://giip.littleworld.net
 
 ## [[SystemOperationTips|システム運営ノーハウ]]
 
+## [[お問い合わせ]]
