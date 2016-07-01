@@ -25,7 +25,3 @@ You can get information the result of job to your mail.
 
 [[Register giipAgent on Linux]]
 
-== [[Other Languages]] ==
-* [[Home|English]]
-* [[ja|日本語]]
-* [[ko|한국어]]
