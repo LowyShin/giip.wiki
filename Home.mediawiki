@@ -1,5 +1,8 @@
 Welcome to the giip wiki!
 
+You can read your language below.
 
 == [[Other Languages]] ==
-{{:Other Languages}}
+* [[en|English]]
+* [[ja|日本語]]
+* [[ko|한국어]]
