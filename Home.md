@@ -23,6 +23,7 @@ You can get information the result of job to your mail.
 
 == [[Operation|Operation & Administration]] ==
 
+[[Register-giipAgent-on-Linux]]
 
 == [[Other Languages]] ==
 * [[Home|English]]
