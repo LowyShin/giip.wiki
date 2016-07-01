@@ -1,0 +1,1 @@
+'''giip''' is automate all human(eg. system engineer) action.
