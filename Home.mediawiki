@@ -25,6 +25,6 @@ You can get information the result of job to your mail.
 
 
 == [[Other Languages]] ==
-* [[en|English]]
+* [[Home|English]]
 * [[ja|日本語]]
 * [[ko|한국어]]
