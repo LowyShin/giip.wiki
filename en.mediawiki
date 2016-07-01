@@ -14,10 +14,10 @@ Register manual giip agent to Linux server
 * make giipAgent.sh
  mkdir /usr/local/scripts
  vi /usr/local/scripts/giipAgent.sh
-*** Click giipAgentLinux02.sh from below logical server detail page
-*** Copy the text opened window
-*** Paste copied text into connected vi window
-*** save and exit
+** Click giipAgentLinux02.sh from below logical server detail page
+** Copy the text opened window
+** Paste copied text into connected vi window
+** save and exit
 * Add crontab
  crontab -l
  (crontab -l ; echo "# 160701 Lowy, for giip")| crontab -
