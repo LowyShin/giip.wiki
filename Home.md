@@ -10,6 +10,10 @@ Service Page : http://giip.littleworld.net
 
 ## [[Service Feature]]
 
+## [[Quick Start Manual]]
+
+## [[KVS]] the Key Value Store for system information
+
 ## [[API]]
 
 giip uses RESTful API, you can import to your own tool any giip factor.
@@ -22,8 +26,6 @@ Essential of giip is automation.
 ## [[Message|Messaging(Notification Service)]]
 
 You can get information the result of job to your mail.
-
-## [[Quick Start Manual]]
 
 ## [[Operation|Operation & Administration]]
 
