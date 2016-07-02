@@ -24,13 +24,13 @@ If you cannot find factor, ask to us anytime.
 
 Essential of giip is automation.
 
-## [[Message|Messaging(Notification Service)]]
+## [[Message Queue Service(Notification Service)|Messaging(Notification Service)]]
 
 You can get information the result of job to your mail.
 
 ## [[Competition]]
 
-## [[Operation|Operation & Administration]]
+## [[Operation & Administration Tips|Operation & Administration]]
 
 [[Register giipAgent on Linux]]
 
