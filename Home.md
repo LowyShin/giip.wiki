@@ -30,7 +30,7 @@ You can get information the result of job to your mail.
 
 ## [[Competition]]
 
-## [[Operation|Operation & Administration Tips]]
+## [[Operation|Operation & Administration]]
 
 [[Register giipAgent on Linux]]
 
