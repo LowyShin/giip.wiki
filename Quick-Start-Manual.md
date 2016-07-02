@@ -20,7 +20,7 @@
  * Input [Label] you want.(this label used for recognize logical server)
  * Select [Service Group] you created at SECRET KEY management page
  * Click the server label you created at logical server list page
- * Click button [giipAgentLinux02.sh] (if you have windows, clicke [giipAgentWin.wsf])
+ * Click button [giipAgentLinux02.sh]. (if you have windows, clicke [giipAgentWin.wsf])
  * Copy the script source text of inside box
 4. Register script on managing server
  * connect the server for manage by SSH or etc.
