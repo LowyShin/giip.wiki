@@ -23,6 +23,8 @@ Essential of giip is automation.
 
 You can get information the result of job to your mail.
 
+## [[Quick Start Manual]]
+
 ## [[Operation|Operation & Administration]]
 
 [[Register giipAgent on Linux]]
