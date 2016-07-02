@@ -12,7 +12,8 @@ Service Page : http://giip.littleworld.net
 
 ## [[Quick Start Manual]]
 
-## [[KVS]] the Key Value Store for system information
+## [[KVS]] 
+the Key Value Store for system information
 
 ## [[API]]
 
