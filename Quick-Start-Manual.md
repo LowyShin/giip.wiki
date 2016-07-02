@@ -1,0 +1,57 @@
+# Register first logical server
+
+1. Add a new Customer
+ * Click icon [CUSTOMER MANAGE] on top menu
+ * Click button [Add a Customer] on customer list page
+ * input [Customer Code] you want (this code used at other information page)
+ * input your customer's full name at [Customer Name] box
+2. Add a new Secret Key
+ * Select customer you created at pull down menu on the screen of top area
+ * Click icon [SECRETKEY] on top menu
+ * Click button [Add Service] on secret key list page
+ * Input [Service Code] you want (this code used at other information page)
+ * Input full service name at [Service Name] box
+ * Input service description at [Service Desc] box
+ * Click button [Insert record]
+ * Click [SecretKey Add] on secretkey list page(If you does not create secret key, you cannot using automation on this service group)
+3. Add a new logical server
+ * Click [Logical Server] on the top menu
+ * Click button [Add Logical Server] on logical server list page
+ * Input [Label] you want.(this label used for recognize logical server)
+ * Select [Service Group] you created at SECRET KEY management page
+ * Click the server label you created at logical server list page
+ * Click button [giipAgentLinux02.sh] (if you have windows, clicke [giipAgentWin.wsf])
+ * Copy the script source text of inside box
+4. Register script on managing server
+ * connect the server for manage by SSH or etc.
+ * Create a file [giipAgent.sh] using the vi command
+ * Paste the source of copied by clipboard
+ * Save and exit
+5. Register on crontab
+```shell
+ ex) * * * * * bash --login -c 'sh /usr/local/scripts/giipAgent.sh'
+```
+6. Register the first your automation script
+ * Click icon [Automation] on the top menu
+ * Click button [Script Management] on queue list page
+ * Click button [Add a Script] on script list page
+ * Input [Script Name] box
+ * Select [Script type] menu
+ * Input [Script Detail] box
+ * Input [Script Source] box
+ * Click button [Insert record]
+7. Apply your automation script to server
+ * Click icon [Logical Server] on the top menu
+ * Click server label you want
+ * Click button [Add Queue] on logical server detail page
+ * Select menu [Script Name]
+ * You may change [Interval]
+ * You may change reapeat
+ * You may set start date. if blank, auto fill now.
+ * You may change Status. default is active
+ * You may put additional script for this server at [Custom variables]
+ * Click button [Insert Queue]
+
+Well Done!! You may see working scripts. If does not work, check your server and script.
+
+You can get giip recommend scripts as below.
