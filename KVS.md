@@ -1,4 +1,4 @@
 You can put any information into giip KVS through RESTful API.
 
 * [[KVS put API]]
-* [[Put Process stat to KVS]]
+* [Put Process stat to KVS](https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutProcChk.sh)
