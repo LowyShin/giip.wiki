@@ -47,4 +47,4 @@
  * You may save same trigger configuration
  * You may save trigger configuration fit to your situation
 
-[Trigger Management]: https://github.com/LowyShin/giip/blob/gh-pages/image/ss/giip-SS-TriggerAdd01.png "giip Trigger Management"
+[Trigger Management]: https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-TriggerAdd01.png "giip Trigger Management"
