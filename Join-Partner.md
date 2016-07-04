@@ -23,11 +23,8 @@ We provide various partner companies’ services as additional services. Even if
 ※ We are looking for a partner having ability to use Docker, CHEF, and Openstack. Please Contact us if you are able to provide services to end users with these skills.
 
 ### Our Partners
-* Notification Service：Multi-use notification service for to inform system information and status
-* GSLB Service：High performance LB service available in any Cloud, Legacy environment
-* Smartphone Push Service：Service to send a great number of Push to Android, iOS
-* Smartphone Message Solution：Smart phone message service with simple setting to use location based service, picture upload, and messaging
+* GSLB Service
+ * High performance LB service available in any Cloud, Legacy environment
+ * If you need load balance between legacy system and cloud servers or differect cloud servers, then use it!
 * NMS Hosting：Service to configure a dedicated NMS server based on MRTG adapted to customers' system.
 * Mail Server Hosting：Customer based dedicated mail server
-* Smartphone Groupware：Dedicated mail server + Enterprise type groupware with same style as Facebook
-Contact us to join our partner network.
