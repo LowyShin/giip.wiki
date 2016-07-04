@@ -8,7 +8,7 @@ Unlike other sales, we deliver a customized proposal with a high success rate by
 
 We are recruiting provider partners who develop and sell solutions and re-sellers who sell services and solutions to end users.
 
-Merits for partners.
+### Merits for partners.
 * We provide English, Japanese, Chinese and Korean service introduction pages.
 * We support global services by liaising local support partners in overseas.
 * Professional concierge partners will analyse the products from provider partner first, and train, consult re-sellers.
@@ -22,7 +22,7 @@ We provide various partner companies’ services as additional services. Even if
 
 ※ We are looking for a partner having ability to use Docker, CHEF, and Openstack. Please Contact us if you are able to provide services to end users with these skills.
 
-Partner solutions
+### Our Partners
 * Notification Service：Multi-use notification service for to inform system information and status
 * GSLB Service：High performance LB service available in any Cloud, Legacy environment
 * Smartphone Push Service：Service to send a great number of Push to Android, iOS
