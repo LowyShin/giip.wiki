@@ -7,8 +7,27 @@ Service Page : http://giip.littleworld.net
 
 ![alt text][giip-intro-position]
 
+We suggest this platform for managing all Cloud/Legacy infrastructure.
+
+* Automation : Your works will be automated by giip. And you may spend the time for your future.
+* Platform : We provide all type of infrastructure and solutions and script by market place
+* Ecosystem : You can sell your script as cloud service by our script market place.
+
 ## [[giip Architecture|Architecture]]
 
+giip Architecture is based on platform. 
+So we just provide 
+
+* Authentication
+ * giip link all type of oauth authentication.
+ * If you have your own authentication, you can connect by our API.
+* Gathering
+ * giip gather all type of information by infrastructure
+ * You can gather the system information and make trigger and get notice and do work automate!
+ * giip support JSON type data.
+ * giip support RESTful API
+* Measuring
+ * If you have a solution that can not porting to cloud, then just connect to us. You can provide to customer as cloud service.
 
 ## [[Service Feature]]
 
