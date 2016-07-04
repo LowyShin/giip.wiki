@@ -26,6 +26,8 @@ So we just provide
  * You can gather the system information and make trigger and get notice and do work automate!
  * giip support JSON type data.
  * giip support RESTful API
+* Messaging Queue
+ * If you want to get notification at any condition of infrastructure, you can get notification by giip.
 * Measuring
  * If you have a solution that can not porting to cloud, then just connect to us. You can provide to customer as cloud service.
 
