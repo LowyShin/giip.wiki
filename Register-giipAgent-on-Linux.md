@@ -5,10 +5,10 @@ Register manual giip agent to Linux server
 * Click server label added from logical server listed page
 * Add Queue
  * add script [gathering linux system information](/LowyShin/giip/blob/gh-pages/giipscripts/sh/getSystemInfoLinux.sh)
- * add script [/LowyShin/giip/blob/gh-pages/giipscripts/sh/getNICInfoLinux.sh](gathering linux NIC information)
- * add script [/LowyShin/giip/blob/gh-pages/giipscripts/sh/getDiskInfoLinux.sh](gathering linux Disk information)
- * add script [/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutNetstatCountLinux.sh](gathering linux Netstat statistics to KVS)
- * add script [/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutDiskUsageLinux.sh](gathering linux Disk Usage to KVS)
+ * add script [gathering linux NIC information](/LowyShin/giip/blob/gh-pages/giipscripts/sh/getNICInfoLinux.sh)
+ * add script [gathering linux Disk information](/LowyShin/giip/blob/gh-pages/giipscripts/sh/getDiskInfoLinux.sh)
+ * add script [gathering linux Netstat statistics to KVS](/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutNetstatCountLinux.sh)
+ * add script [gathering linux Disk Usage to KVS](/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutDiskUsageLinux.sh)
 * Connect to Linux server
  ssh -p 22 root@1.1.1.1
 * make giipAgent.sh
