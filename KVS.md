@@ -12,3 +12,6 @@ You can see KVS data and messaging in [[Trigger management]] page.
 * [Put Disk usage to giip KVS](https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutDiskUsageLinux.sh)
 * [Put Connection count from netstat to giip KVS](https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutNetstatConnCnt.sh)
 * [Put lsyncd status from ps -ef command to giip KVS](https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutProcChk_lsyncd.sh)
+* [Put nginx status from ps -ef command to giip KVS](https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutProcChk_nginx.sh)
+
+
