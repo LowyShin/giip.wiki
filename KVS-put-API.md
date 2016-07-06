@@ -6,19 +6,19 @@
  * http://giip.littleworld.net/API/kvs/put
 * Input Parameter
  * sk
-  * Secret Key
+   * Secret Key
  * type
-  * "lssn"
-   * Logical Server identity number (You can see logical server detail page)
-   * This version only can use "lssn"
+   * "lssn"
+     * Logical Server identity number (You can see logical server detail page)
+     * This version only can use "lssn"
  * key
-  * lssn (fixed)
-   * Logical Server identity number
-   * Using number
+   * lssn (fixed)
+     * Logical Server identity number
+     * Using number
  * factor
-  * Checking unit name
+   * Checking unit name
  * value
-  * data(JSON)
+   * data(JSON)
 * example
 ```shell
 sk="fkewjfkelwjkfjwel"
