@@ -23,3 +23,5 @@ giip script merits are as below.
  * Alert function associated with Notification Service
  * Displaying logs on the web and managing associated with Notification Service
 Simple set up is needed to use scripts function. By spending around 1 minute, server management will be much easier.
+
+[[Make script for giip]]
