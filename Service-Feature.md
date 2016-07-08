@@ -67,4 +67,4 @@ You can manage scripts centrally and send them to servers. No need of registerin
 The language availability depends on applications installed on the OS. Please check if the essential application has been installed on the OS.
 
 
-[Logical Server Detail]https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-LogicalServerDetail.png "Logical Server Detail"
+[Logical Server Detail]: https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-LogicalServerDetail.png "Logical Server Detail"
