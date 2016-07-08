@@ -15,6 +15,7 @@ We suggest this platform for managing all Cloud/Legacy infrastructure.
 
 ## [[giip Architecture|Architecture]]
 
+![alt text][giipArchitecture]
 giip Architecture is based on platform. 
 So we just provide 
 
@@ -47,6 +48,8 @@ So we just provide
 ## [[KVS]] 
 the Key Value Store for system information
 
+![alt text][Trigger Graph]
+
 ## [[API]]
 
 giip uses RESTful API, you can import to your own tool any giip factor.
@@ -58,9 +61,13 @@ Essential of giip is automation.
 
 ## [[Message Queue Service(Notification Service)|Messaging(Notification Service)]]
 
+![alt text][giipMessageQueue]
+
 You can get information the result of job to your mail.
 
 ## [[Competition]]
+
+![alt text][giipCompetition]
 
 ## [[Operation & Administration Tips|Operation & Administration]]
 
@@ -68,4 +75,8 @@ You can get information the result of job to your mail.
 
 ## [[Join Partner]]
 
-[giip-intro-position]: https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-Intro-Position.jpg "giip-intro-position"
+[giip-intro-position]: /LowyShin/giip/blob/gh-pages/images/ss/giip-Intro-Position.jpg "giip-intro-position"
+[giipCompetition]: /LowyShin/giip/blob/gh-pages/images/giip-competition.jpg "giip Competition"
+[giipMessageQueue]: /LowyShin/giip/blob/gh-pages/images/giip-MessageQueArchitecture.jpg "giip Message Queue"
+[Trigger Graph]: /LowyShin/giip/blob/gh-pages/images/ss/giip-SS-TriggerAdd01-Graph.png "giip Trigger Graph"
+[giipArchitecture]: /LowyShin/giip/blob/gh-pages/images/giip-Architecture.jpg "giip Architecture"
