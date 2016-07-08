@@ -21,7 +21,7 @@ How long have you had a hard time using services which couldn't manage other res
  * You don't need to waste of your time anymore to modify one by one after changing IP or to find IP which is added accidentally
  * It imports all IP used by server that you registered with easier viewing, so that you don't need to prepare IP management register.
 
-### API support
+### [API support](API)
 * API supports RESTful.
 * You can call API using scripts manually..
 * If you have administration page, you can use our service as your system administration page by inserting them with API.
