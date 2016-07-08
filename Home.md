@@ -33,6 +33,15 @@ So we just provide
 
 ## [[Service Feature]]
 
+* Convenient register of server resources
+* Periodic checks feature
+* Countermeasure against the sign of server errors
+* Manage all resources in one place with cloud and legacy servers!
+* RESTful API support
+* IT Infra & solution eco-system
+* Various management point offer
+* Central automation control
+
 ## [[Quick Start Manual]]
 
 ## [[KVS]] 
