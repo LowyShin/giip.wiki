@@ -34,6 +34,8 @@ So we just provide
 
 ## [[Service Feature]]
 
+![alt text][Logical Server Detail]
+
 * Convenient register of server resources
 * Periodic checks feature
 * Countermeasure against the sign of server errors
@@ -80,3 +82,4 @@ You can get information the result of job to your mail.
 [giipMessageQueue]: /LowyShin/giip/blob/gh-pages/images/giip-MessageQueArchitecture.jpg "giip Message Queue"
 [Trigger Graph]: /LowyShin/giip/blob/gh-pages/images/ss/giip-SS-TriggerAdd01-Graph.png "giip Trigger Graph"
 [giipArchitecture]: /LowyShin/giip/blob/gh-pages/images/giip-Architecture.jpg "giip Architecture"
+[Logical Server Detail]: /LowyShin/giip/blob/gh-pages/images/ss/giip-SS-LogicalServerDetail.png "Logical Server Detail"
