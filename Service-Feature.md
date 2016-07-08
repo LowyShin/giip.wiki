@@ -1,4 +1,5 @@
 ### Convenient register of server resources
+![alt text][Logical Server Detail]
 * After registering server and downloading scripts, once you execute the scripts on a server, resource information of a server is automatically saved to DB.
 * It takes only few seconds from registering a server to saving server resource information.
 * Support for automatic registering scripts on Linux, Windows server
@@ -64,3 +65,6 @@ You can manage scripts centrally and send them to servers. No need of registerin
 >> [Central automation control feature](Automation)
 
 The language availability depends on applications installed on the OS. Please check if the essential application has been installed on the OS.
+
+
+[Logical Server Detail]https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-LogicalServerDetail.png "Logical Server Detail"
