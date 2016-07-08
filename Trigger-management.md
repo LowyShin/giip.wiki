@@ -49,7 +49,7 @@
   * You may save trigger configuration fit to your situation
 
 You can see triggered data as graph, when you added trigger point
-![alt text][Trigger Management]
+![alt text][Trigger Graph]
 
 X : Checked date
 Y : Attribute you select
