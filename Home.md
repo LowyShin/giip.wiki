@@ -3,7 +3,13 @@ Service Page : http://giip.littleworld.net
 
 ## [[giip Introduction|Introduction]]
 
-'''giip''' is automate all human(eg. system engineer) action.
+'''giip''' is provide infrastructure management automation.
+The goal of '''giip''' is '''Non human Data Center! (Data center manage automation)'''
+
+* We can manage Legacy/Cloud servers at same time.
+* We can manage servers on any cloud providers and any hypervisors.
+* If you using AWS container service or CHEF(http://getchef.com) automation, giip help your operation and management.
+* If you want get system variables or database data as logging, easy to logging and triggering by giip KVS
 
 ![alt text][giip-intro-position]
 
