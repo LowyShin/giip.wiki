@@ -4,6 +4,7 @@ Service Page : http://giip.littleworld.net
 ## [[giip Introduction|Introduction]]
 
 '''giip''' is provide infrastructure management automation.
+
 The goal of '''giip''' is '''Non human Data Center! (Data center manage automation)'''
 
 * We can manage Legacy/Cloud servers at same time.
