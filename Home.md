@@ -7,7 +7,7 @@ Service Page : http://giip.littleworld.net
 
 The goal of '''giip''' is '''None human Data Center! (Data center whole manage automation)'''
 
-* We can manage Legacy/Cloud servers at same time.
+* We can manage Legacy/Cloud servers at single UI.
 * We can manage servers on any cloud providers and any hypervisors.
 * If you using AWS container service or CHEF(http://getchef.com) automation, giip help your operation and management.
 * If you want get system variables or database data as logging, easy to logging and triggering by giip KVS
