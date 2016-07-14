@@ -22,7 +22,7 @@ We provide various partner companies’ services as additional services. Even if
 
 ※ We are looking for a partner having ability to use Docker, CHEF, and Openstack. Please Contact us if you are able to provide services to end users with these skills.
 
-### Our Partners
+### [[Our Partners|Partners]]
 * GSLB Service
  * High performance LB service available in any Cloud, Legacy environment
  * If you need load balance between legacy system and cloud servers or differect cloud servers, then use it!
