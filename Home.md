@@ -87,6 +87,11 @@ You can get information the result of job to your mail.
 If you have security issue, we provide your own environment and located your data center or cloud center
 Please, [[contact to us|Partners]]
 
+## Roadmap
+
+* 2016.4Q. Find service down before server error using machine learning by logistic regression algorithm.
+* 2017.1Q. Open market place with Solution, Script, Infrastructure.
+
 ## [[Join Partner]]
 
 [giip-intro-position]: /LowyShin/giip/blob/gh-pages/images/ss/giip-Intro-Position.jpg "giip-intro-position"
