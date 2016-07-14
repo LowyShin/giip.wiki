@@ -85,7 +85,7 @@ You can get information the result of job to your mail.
 ## On-premise Edition
 
 If you have security issue, we provide your own environment and located your data center or cloud center
-Please, [[contact to us|partners]]
+Please, [[contact to us|Partners]]
 
 ## [[Join Partner]]
 
