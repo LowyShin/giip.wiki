@@ -89,7 +89,7 @@ Please, [[contact to us|Partners]]
 
 ## Roadmap
 
-* 2016.4Q. Find service down before server error using machine learning by logistic regression algorithm.
+* 2016.4Q. Find service down before catch server error using machine learning by logistic regression algorithm.
 * 2017.1Q. Open market place with Solution, Script, Infrastructure.
 
 ## [[Join Partner]]
