@@ -3,9 +3,9 @@ Service Page : http://giip.littleworld.net
 
 ## [[giip Introduction|Introduction]]
 
-'''giip''' is '''Engine''' that provide infrastructure management automation.
+**giip** is **Engine** that provide infrastructure management automation.
 
-The goal of '''giip''' is '''None human Data Center! (Data center whole manage automation)'''
+The goal of **giip** is **None human Data Center! (Data center whole manage automation)**
 
 * We can manage Legacy/Cloud servers at single UI.
 * We can manage servers on any cloud providers and any hypervisors.
@@ -92,7 +92,7 @@ Please, [[contact to us|Partners]]
 * 2016.4Q. System analytics phase. Find service down before catch server error using machine learning by logistic regression algorithm.
 * 2017.1Q. Predict phase. We notice and suggest official KB(knowledge base) for error point when before the failure occurred.
 * 2017.2Q. Data center management automation. We provide fully management automation that merged giip automation and predict service.
-* 2017.3Q. Open market place of '''management knowledge(giip automation script)''', 3rd party solution, infrastructure.
+* 2017.3Q. Open market place of **management knowledge(giip automation script)**, 3rd party solution, infrastructure.
 
 ## [[Join Partner]]
 
