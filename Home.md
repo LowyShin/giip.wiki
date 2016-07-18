@@ -96,7 +96,7 @@ Please, [[contact to us|Partners]]
 
 ## [[Join Partner]]
 
-[giip-intro-position]: /LowyShin/giip/blob/gh-pages/images/ss/giip-Intro-Position.jpg "giip-intro-position"
+[giip-intro-position]: /LowyShin/giip/blob/gh-pages/images/ss/giip_position1607.png "giip-intro-position"
 [giipCompetition]: /LowyShin/giip/blob/gh-pages/images/giip-competition.jpg "giip Competition"
 [giipMessageQueue]: /LowyShin/giip/blob/gh-pages/images/giip-MessageQueArchitecture.jpg "giip Message Queue"
 [Trigger Graph]: /LowyShin/giip/blob/gh-pages/images/ss/giip-SS-TriggerAdd01-Graph.png "giip Trigger Graph"
