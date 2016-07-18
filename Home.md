@@ -3,6 +3,8 @@ Service Page : http://giip.littleworld.net
 
 ## [[giip Introduction|Introduction]]
 
+![alt text][giip-concept]
+
 **giip** is **Engine** that provide infrastructure management automation.
 
 The goal of **giip** is **None human Data Center! (Data center whole manage automation)**
@@ -96,6 +98,7 @@ Please, [[contact to us|Partners]]
 
 ## [[Join Partner]]
 
+[giip-concept]: /LowyShin/giip/blob/gh-pages/images/ss/giip_intro02.png "giip-concept"
 [giip-intro-position]: /LowyShin/giip/blob/gh-pages/images/ss/giip_position1607.png "giip-intro-position"
 [giipCompetition]: /LowyShin/giip/blob/gh-pages/images/giip-competition.jpg "giip Competition"
 [giipMessageQueue]: /LowyShin/giip/blob/gh-pages/images/giip-MessageQueArchitecture.jpg "giip Message Queue"
