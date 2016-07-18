@@ -1,3 +1,5 @@
+![alt text][giip-concept]
+
 ### Service Overview
 Cloud environment has become more common. I believe that most of SE has experienced cloud services, although Cloud services have to be used additionally using current Legacy equipment most of the times. Even it makes SE take more time to learn how to use complicated user portal by using multiple cloud services.
 
@@ -58,3 +60,5 @@ Please consult us by clicking 'inquiry', if there is a need of On-Premise Editio
 
 
 Some people wonder how we can get profit when we offer free services. To conclude, a profit will be made by you. You can simply use this service for free, and if you need to purchase infra service, appliance, solution, software, please inquire of us. If you need to purchase anyway, it would be great to contribute to the development of our service by purchasing our service, since this will bring the benefit of free service to you too. You will get an opportunity to use paid service for free by using this system. This is the vision what we would like to bring. Thank you in advance for your support.
+
+[giip-concept]: /LowyShin/giip/blob/gh-pages/images/ss/giip_intro02.png "giip-concept"
