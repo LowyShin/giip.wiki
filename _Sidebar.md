@@ -14,3 +14,4 @@ Service Page : http://giip.littleworld.net
 * [[Register giipAgent on Linux]]
 * [[contact to us|Partners]]
 * [[Join Partner]]
+* [[Version History]]
