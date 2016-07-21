@@ -1,5 +1,8 @@
 ## system information API
 
+## Basic System API
+* [[SysInfoUpdate]]
+
 ## KVS API
 * [[KVS put API]]
  * You can put any system information and trigger and get message or do server action using KVS API
