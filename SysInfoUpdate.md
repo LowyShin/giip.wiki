@@ -21,9 +21,7 @@
     * Manufacturer Serial Number (H/W Serial number)
 * Output
   * None
-
-
-example
+* example
 ```shell
 # Get System Variables =========================================
 hn=`uname -n`
