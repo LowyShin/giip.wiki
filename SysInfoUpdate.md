@@ -1,7 +1,7 @@
 ### Specification
 
 * URI
-  * /API/lsvr/update
+  * /API/lsvr/sysinfo/update
 * Input Parameter
   * at
     * Secret Key
