@@ -1,6 +1,7 @@
 ## system information API
 
 ## Basic System API
+* [[getServerList]]
 * [[SysInfoUpdate]]
 
 ## KVS API
