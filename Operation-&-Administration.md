@@ -1,1 +1,2 @@
-[[Register giipAgent on Linux]]
+* [[Register giipAgent on Linux]]
+* [[Linux Disk Partitioning]]
