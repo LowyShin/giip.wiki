@@ -103,5 +103,5 @@ Please, [[contact to us|Partners]]
 [giipCompetition]: /LowyShin/giip/blob/gh-pages/images/giip-competition.jpg "giip Competition"
 [giipMessageQueue]: /LowyShin/giip/blob/gh-pages/images/giip-MessageQueArchitecture.jpg "giip Message Queue"
 [Trigger Graph]: /LowyShin/giip/blob/gh-pages/images/ss/giip-SS-TriggerAdd01-Graph.png "giip Trigger Graph"
-[giipArchitecture]: /LowyShin/giip/blob/gh-pages/images/giip-Architecture.jpg "giip Architecture"
+[giipArchitecture]: /LowyShin/giip/blob/gh-pages/images/ss/giip_architecture_1607.png "giip Architecture"
 [Logical Server Detail]: /LowyShin/giip/blob/gh-pages/images/ss/giip-SS-LogicalServerDetail.png "Logical Server Detail"
