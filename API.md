@@ -8,9 +8,18 @@
 * [[KVS put API]]
  * You can put any system information and trigger and get message or do server action using KVS API
 
+## JSON to Graph
+* You can make viewer standard JSON graph(morris, jplot, etc) using giip KVS API
+![alt text][giip-SS-morrisGraph]
+
+## JSON to Table
+* You can make your own html table using giip KVS API
+![alt text][giip-SS-JSONTable]
+
 ## Messaging API
 * 1607 Lowy, Moving and integrate to KVS API.
 * You can use When you using now, But this function will be disappeared.
 * You can get any type of message using message API
 
-
+[giip-SS-morrisGraph]: /LowyShin/giip/blob/gh-pages/images/ss/giip-SS-morrisGraph.png "giip morris graph"
+[giip-SS-JSONTable]: /LowyShin/giip/blob/gh-pages/images/ss/giip-SS-JSONTable.png "giip JSON table"
