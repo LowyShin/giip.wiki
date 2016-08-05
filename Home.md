@@ -5,7 +5,7 @@ Service Page : http://giip.littleworld.net
 
 ![alt text][giip-concept]
 
-**giip** is **Engine** that provide infrastructure management automation.
+**giip** is **Engine** that provide all type of cloud/legacy infrastructure management automation.
 
 The goal of **giip** is **None human Data Center! (Data center whole manage automation)**
 
