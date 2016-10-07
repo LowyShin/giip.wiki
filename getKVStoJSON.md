@@ -10,10 +10,10 @@
    * Server Number by giip
  * factor
    * KVS Factor
-   * ex) MYSQLCHAINLOCK
+    * ex) MYSQLCHAINLOCK
  * Attrib
    * KVS Attribute
-   * ex) THREADS_CONNECTED
+    * ex) THREADS_CONNECTED
  * otype
    * Output type
-   * ex) json
+    * ex) json
