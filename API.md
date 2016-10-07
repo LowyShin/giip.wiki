@@ -8,6 +8,7 @@
 * [[KVS put API]]
  * You can put any system information and trigger and get message or do server action using KVS API
  * more example : [examples](/LowyShin/giip/tree/gh-pages/giipscripts)
+* [[getKVStoJSON]]
 
 ## JSON to Graph
 * You can make viewer standard JSON graph(morris, jplot, etc) using giip KVS API
