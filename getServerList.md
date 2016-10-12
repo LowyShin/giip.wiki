@@ -54,7 +54,8 @@
     * IDC location(country code)
   * CName
     * Customer name
-* example
+
+### example
 ```shell
 # Get System Variables =========================================
 sk="<your secret key>"
@@ -64,3 +65,6 @@ qs="sk=$sk"
 APIURL="http://giip.littleworld.net/API/lsvr/list?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```
+
+### HTML Sample
+* https://github.com/LowyShin/giip/blob/gh-pages/CustomUI/giipLSvrList.html
