@@ -12,4 +12,4 @@ giip는 RESTful API를 이용하여 통신하고 있습니다.
 자신의 개발 툴이기 때문에 인증 처리는 직접 만들어야 하고, 인증에 맞추어 Secret Key를 할당하는 룰을 직접 만들어야 합니다. 
 예제에서는 자신만의 툴이기 때문에 인증은 생략하고 만들도록 하겠습니다. 
 
-1. 서버 리스트 표시(JSON to HTML Server List(ko))
+1. [서버 리스트 표시](JSON to HTML Server List(ko))
