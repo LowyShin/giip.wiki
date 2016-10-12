@@ -17,3 +17,17 @@
  * otype
    * Output type
     * ex) json
+
+### example
+```shell
+# Get System Variables =========================================
+sk="<your secret key>"
+
+# Send to API Server =========================================
+qs="sk=$sk"
+APIURL="http://giip.littleworld.net/api/kvs/attrib/get?$qs"
+wget "$APIURL" -O giipAPISYS.txt
+```
+
+### HTML Sample
+* https://github.com/LowyShin/giip/blob/gh-pages/CustomUI/giipKVSGet.html
