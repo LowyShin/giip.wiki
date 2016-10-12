@@ -9,6 +9,7 @@ JSON으로 받은 서버 리스트를 이용하여 테이블로 표시하는 예
 2. API호출 URL작성
  * 호출 형식
  * `http://secure.littleworld.net/api/lsvr/list?sk=<Secret Key>`
+ * [API 상세 사양](API)
 3. JSON HTML작성
  * 아래 URL에서 소스 파일 다운로드
  * https://github.com/LowyShin/giip/blob/gh-pages/CustomUI/giipLSvrList.html
