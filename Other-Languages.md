@@ -6,7 +6,7 @@ Other Languages
 
 * [English](Home)
 * [日本語](ja)
-* [한국어](ko)
+* [한국어](https://github.com/LowyShin/giip-ko/wiki)
 
 
 * [[Contact Us]]
