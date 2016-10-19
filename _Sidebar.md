@@ -15,3 +15,5 @@ Service Page : http://giip.littleworld.net
 * [[contact to us|Partners]]
 * [[Join Partner]]
 * [[Version History]]
+
+* [[Other Languages]]
