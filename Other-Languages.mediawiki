@@ -1,3 +1,12 @@
-* [[en|English]]
-* [[ja|日本語]]
-* [[ko|한국어]]
+Go to giip service Page : http://giip.littleworld.net
+
+Sample automation scripts : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
+
+Other Languages
+
+* [English](Home)
+* [日本語](ja)
+* [한국어](ko)
+
+
+* [[Contact Us]]
