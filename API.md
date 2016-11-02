@@ -3,7 +3,10 @@
 ## Basic System API
 * [[getServerList]] : You can get logical server list.
 * [[SysInfoUpdate]] : You can get logical server detail information.
-* [[Enforce Queue]] : You can push your queue to server immediately.
+
+## CQE (Command Queue Engine)
+* [[Queue List]] : You can get queue list of logical server server.
+* [[Enforce Queue]] : You can push your queue to logical server immediately.
 
 ## KVS API
 * [[KVS put API]]
