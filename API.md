@@ -1,9 +1,9 @@
 ## system information API
 
 ## Basic System API
-* [[getServerList]] You can get logical server list.
-* [[SysInfoUpdate]] You can get logical server detail information.
-* [[Enforce Queue]] You can push your queue to server immediately.
+* [[getServerList]] : You can get logical server list.
+* [[SysInfoUpdate]] : You can get logical server detail information.
+* [[Enforce Queue]] : You can push your queue to server immediately.
 
 ## KVS API
 * [[KVS put API]]
