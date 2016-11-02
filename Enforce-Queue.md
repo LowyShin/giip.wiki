@@ -1,7 +1,7 @@
 ### Specification
 
 * URI
-  * http://giip.littleworld.net/API/cqe/force?sk=<sk>&mslsn=<mslsn>
+  * http://giip.littleworld.net/API/cqe/force?sk=\<sk\>&mslsn=\<mslsn\>
 * Input Parameter
   * sk
     * Secret Key
