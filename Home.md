@@ -3,7 +3,7 @@ Service Page : http://giip.littleworld.net
 
 ## [[giip Introduction|Introduction]]
 
-![alt text][giip-concept]
+![alt text][giip-concept-AISE]
 
 **giip** is **Engine** that provide all type of cloud/legacy infrastructure management automation.
 
@@ -98,6 +98,8 @@ Please, [[contact to us|Partners]]
 
 ## [[Join Partner]]
 
+
+[giip-concept-AISE]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/giip-PP-Intro-AISE.png "giip-concept-AISE"
 [giip-concept]: /LowyShin/giip/blob/gh-pages/images/ss/giip_intro02.png "giip-concept"
 [giip-intro-position]: /LowyShin/giip/blob/gh-pages/images/ss/giip_position1607.png "giip-intro-position"
 [giipCompetition]: /LowyShin/giip/blob/gh-pages/images/giip-competition.jpg "giip Competition"
