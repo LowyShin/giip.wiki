@@ -2,12 +2,14 @@
 
 1. Add a new Customer
  * Click icon [CUSTOMER MANAGE] on top menu
+ * ![Customer Manage](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-CustomerManage.png)
  * Click button [Add a Customer] on customer list page
  * input [Customer Code] you want (this code used at other information page)
  * input your customer's full name at [Customer Name] box
 * Add a new Secret Key
  * Select customer you created at pull down menu on the screen of top area
  * Click icon [SECRETKEY] on top menu
+ * ![SecretKey](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-SecretKeypng.png)
  * Click button [Add Service] on secret key list page
  * Input [Service Code] you want (this code used at other information page)
  * Input full service name at [Service Name] box
@@ -16,6 +18,7 @@
  * Click [SecretKey Add] on secretkey list page(If you does not create secret key, you cannot using automation on this service group)
 * Add a new logical server
  * Click [Logical Server] on the top menu
+ * ![Logical Server](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-LogicalServer.png)
  * Click button [Add Logical Server] on logical server list page
  * Input [Label] you want.(this label used for recognize logical server)
  * Select [Service Group] you created at SECRET KEY management page
@@ -31,6 +34,7 @@
   * `* * * * * bash --login -c 'sh /usr/local/scripts/giipAgent.sh'`
 * Register the first your automation script
  * Click icon [Automation] on the top menu
+ * ![Automation](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-Automation.png)
  * Click button [Script Management] on queue list page
  * Click button [Add a Script] on script list page
  * Input [Script Name] box
