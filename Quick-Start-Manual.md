@@ -8,6 +8,7 @@
  * input your customer's full name at [Customer Name] box
 * Add a new Secret Key
  * Select customer you created at pull down menu on the screen of top area
+ * ![Select Customer](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-TopBar-CustomerSelect.png)
  * Click icon [SECRETKEY] on top menu
  * ![SecretKey](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-SecretKeypng.png)
  * Click button [Add Service] on secret key list page
