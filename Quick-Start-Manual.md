@@ -38,6 +38,7 @@ __# Register first logical server
  * Click button [giipAgentLinux02.sh]. (if you have windows, clicke [giipAgentWin.wsf])
  * ![giipAgentLinux02.s](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-giipAgentLinux02.sh.png)
  * Copy the script source text of inside box
+ * ![inside box](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-inside%20box.png)
 * Register script on managing server
  * connect the server for manage by SSH or etc.
  * Create a file [giipAgent.sh] using the vi command
