@@ -65,6 +65,7 @@ __# Register first logical server
  * ![Insert record](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Insert%20record.png)
 * Apply your automation script to server
  * Click icon [Logical Server] on the top menu
+ * ![Logical Server](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-LogicalServer.png)
  * Click server label you want
  * Click button [Add Queue] on logical server detail page
  * Select menu [Script Name]
