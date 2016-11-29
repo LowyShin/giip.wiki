@@ -60,6 +60,7 @@ __# Register first logical server
  * Input [Script Detail] box
  * ![Script Detail](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20Detail.png)
  * Input [Script Source] box
+ * ![Script Source](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20Source.png)
  * Click button [Insert record]
 * Apply your automation script to server
  * Click icon [Logical Server] on the top menu
