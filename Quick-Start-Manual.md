@@ -56,6 +56,7 @@ __# Register first logical server
  * Input [Script Name] box
  * ![Script Name](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20Name.png)
  * Select [Script type] menu
+ * ![Script type](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20type.png)
  * Input [Script Detail] box
  * Input [Script Source] box
  * Click button [Insert record]
