@@ -54,6 +54,7 @@ __# Register first logical server
  * Click button [Add a Script] on script list page
  * ![Add a Script](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20a%20Script.png)
  * Input [Script Name] box
+ * ![Script Name](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20Name.png)
  * Select [Script type] menu
  * Input [Script Detail] box
  * Input [Script Source] box
