@@ -8,6 +8,7 @@ __# Register first logical server
  * input [Customer Code] you want (this code used at other information page)
  * ![Customer Code](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-ss-Customer%20Code.png)
  * input your customer's full name at [Customer Name] box
+ * ![Customer Name](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Customer%20name.png)
  * Add a new Secret Key
  * Select customer you created at pull down menu on the screen of top area
  * ![Select Customer](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-TopBar-CustomerSelect.png)
