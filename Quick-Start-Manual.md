@@ -23,6 +23,7 @@ __# Register first logical server
  * Input service description at [Service Desc] box
  * ![Service Des](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Service%20Desc.png)
  * Click button [Insert record]
+ * ![Insert record](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Insert%20record.png)
  * Click [SecretKey Add] on secretkey list page(If you does not create secret key, you cannot using automation on this service group)
 * Add a new logical server
  * Click [Logical Server] on the top menu
