@@ -33,6 +33,7 @@ __# Register first logical server
  * Input [Label] you want.(this label used for recognize logical server)
  * ![Label](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Label.png)
  * Select [Service Group] you created at SECRET KEY management page
+ * ![Service Group](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Service%20Group.png)
  * Click the server label you created at logical server list page
  * Click button [giipAgentLinux02.sh]. (if you have windows, clicke [giipAgentWin.wsf])
  * Copy the script source text of inside box
