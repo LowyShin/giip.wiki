@@ -52,6 +52,7 @@ __# Register first logical server
  * Click button [Script Management] on queue list page
  * ![Script Management](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20Management.png)
  * Click button [Add a Script] on script list page
+ * ![Add a Script](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20a%20Script.png)
  * Input [Script Name] box
  * Select [Script type] menu
  * Input [Script Detail] box
