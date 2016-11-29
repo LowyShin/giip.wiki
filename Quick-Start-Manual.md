@@ -69,6 +69,7 @@ __# Register first logical server
  * Click server label you want
  * ![label](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Label.png)
  * Click button [Add Queue] on logical server detail page
+ * ![Add Queue](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20Queue.png)
  * Select menu [Script Name]
  * You may change [Interval]
  * You may change reapeat
