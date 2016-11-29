@@ -50,6 +50,7 @@ __# Register first logical server
  * Click icon [Automation] on the top menu
  * ![Automation](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-Automation.png)
  * Click button [Script Management] on queue list page
+ * ![Script Management](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20Management.png)
  * Click button [Add a Script] on script list page
  * Input [Script Name] box
  * Select [Script type] menu
