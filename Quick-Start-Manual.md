@@ -36,6 +36,7 @@ __# Register first logical server
  * ![Service Group](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Service%20Group.png)
  * Click the server label you created at logical server list page
  * Click button [giipAgentLinux02.sh]. (if you have windows, clicke [giipAgentWin.wsf])
+ * ![giipAgentLinux02.s](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-giipAgentLinux02.sh.png)
  * Copy the script source text of inside box
 * Register script on managing server
  * connect the server for manage by SSH or etc.
