@@ -29,7 +29,7 @@ __# Register first logical server
  * Click [Logical Server] on the top menu
  * ![Logical Server](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-LogicalServer.png)
  * Click button [Add Logical Server] on logical server list page
- * ![Add Logical Server](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20Logical%20Server%5D.png)
+ * ![Add Logical Server](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20Logical%20Server.png)
  * Input [Label] you want.(this label used for recognize logical server)
  * Select [Service Group] you created at SECRET KEY management page
  * Click the server label you created at logical server list page
