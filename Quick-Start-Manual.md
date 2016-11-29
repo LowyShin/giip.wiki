@@ -1,9 +1,10 @@
-# Register first logical server
+__# Register first logical server
 
 1. Add a new Customer
  * Click icon [CUSTOMER MANAGE] on top menu
  * ![Customer Manage](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-CustomerManage.png)
  * Click button [Add a Customer] on customer list page
+ *![Add a Customer](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20a%20Customer.png)
  * input [Customer Code] you want (this code used at other information page)
  * input your customer's full name at [Customer Name] box
 * Add a new Secret Key
