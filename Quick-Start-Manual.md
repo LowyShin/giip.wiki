@@ -80,6 +80,7 @@ __# Register first logical server
  * You may put additional script for this server at [Custom variables]
  *![Custom variables](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Custom%20variables.png)
  * Click button [Insert Queue]
+ *![Insert Queue](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-insertQue.png)
 
 Well Done!! You may see working scripts. If does not work, check your server and script.
 
