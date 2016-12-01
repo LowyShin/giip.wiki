@@ -71,6 +71,7 @@ __# Register first logical server
  * Click button [Add Queue] on logical server detail page
  * ![Add Queue](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20Queue.png)
  * Select menu [Script Name]
+ *![Script Name](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-scriptname.png)
  * You may change [Interval]
  * You may change reapeat
  * You may set start date. if blank, auto fill now.
