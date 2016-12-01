@@ -73,6 +73,7 @@ __# Register first logical server
  * Select menu [Script Name]
  *![Script Name](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-scriptname.png)
  * You may change [Interval]
+ *![Interval](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Interval.png)
  * You may change reapeat
  * You may set start date. if blank, auto fill now.
  * You may change Status. default is active
