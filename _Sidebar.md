@@ -12,7 +12,12 @@ Service Page : http://giip.littleworld.net
 * [[Competition]]
 * [[Operation & Administration Tips|Operation & Administration]]
 * [[Register giipAgent on Linux]]
+
+
 * [[contact to us|Partners]]
 * [[Join Partner]]
+* [[Promotion]]
+
+
 * [[Version History]]
 * [[Other Languages]]
