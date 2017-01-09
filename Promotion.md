@@ -17,5 +17,6 @@ We provide infrastructures by partners.
   * $30.00/mo. for each domain
   * Unlimited requests required.
   * Region free
+  * Support hybrid infrastructure(VM + PM + AWS and any type of servers)
 
 for ask detail or apply to [[Contact Us]]
