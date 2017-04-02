@@ -2,7 +2,6 @@ KVS API를 이용하여 KVS를 저장한 뒤에 Trigger Management로 임계치�
 이 Log를 JSON으로 받을 수 있는 API를 이용하여 테이블로 표시하는 예제 입니다.
 
 1. 사전준비
-  * ddd
   * KVS API를 이용하여 데이터 저장
   * Logical Server Detail > Trigger Management 에서 Trigger 설정
   * 시간이 흘러 값을 축적
