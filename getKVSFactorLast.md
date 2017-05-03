@@ -27,4 +27,4 @@ wget "$APIURL" -O giipAPISYS.txt
 ```
 
 ### HTML Sample
-* https://github.com/LowyShin/giip/blob/gh-pages/CustomUI/giipKVSFactorGet.html
+* https://github.com/LowyShin/giip/blob/gh-pages/CustomUI/giipAPI-getKVSFactorLast.html
