@@ -20,6 +20,7 @@
 
 ## JSON to Table
 * You can make your own html table using giip KVS API
+* Verb : [[getKVSFactorLast]]
 ![alt text][giip-SS-JSONTable]
 
 ## Messaging API
