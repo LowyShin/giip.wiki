@@ -15,6 +15,7 @@
 * [getKVSAttrib](getKVStoJSON) : Get attribute value you triggered.
 * [[getKVSFactorLast]] : Get last factor data.
 * [[getKVSFactorRange]] : Get KVS factor data by range.
+* [[getKVSFactorGroup]] : Get KVS factor group data.
 
 ## JSON to Graph
 * You can make viewer standard JSON graph(morris, jplot, etc) using giip KVS API
