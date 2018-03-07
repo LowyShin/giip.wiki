@@ -14,6 +14,7 @@
  * more example : [examples](/LowyShin/giip/tree/gh-pages/giipscripts)
 * [getKVSAttrib](getKVStoJSON) : Get attribute value you triggered.
 * [[getKVSFactorLast]] : Get last factor data.
+* [[getKVSAllRange]] : Get KVS all data by range.
 
 ## JSON to Graph
 * You can make viewer standard JSON graph(morris, jplot, etc) using giip KVS API
