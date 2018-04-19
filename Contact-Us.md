@@ -4,6 +4,8 @@ You may fill contact info as below, we can do more support.
 And we use your information only for support.
 
 Please mail to us when you need gas. 
+We are finding advertisement and partner.
+Please, contact to us any kind of relationship.
 
 ***
 
@@ -13,6 +15,8 @@ Please mail to us when you need gas.
 
 マーケットプレイスを利用するにはgasが必要になります。メールにてご連絡頂ければ担当者からチャージのご対応をさせていただきますのでご気軽にご連絡ください。
 
+マーケットプレイスにソリューション及びインフラ、スクリプトなどがご提供できるパートナー様とインフラとソリューションなどの広告主を募集中です。ご気軽にご連絡ください。
+
 ***
 
 한국어 대응이 가능합니다. 한국어로 자유롭게 질문해 주세요.
@@ -21,6 +25,8 @@ Please mail to us when you need gas.
 이 정보는 서포트 이 외에는 사용하지 않습니다.
 
 gas가 필요하신 분은 메일을 주시면 충전 방법을 안내해 드리겠습니다.
+
+좋은 솔루션이나 인프라, 운영 서비스 등을 가지고 계신 기업께서는 연락을 주시면 광고 또는 파트너십으로 전 세계에 공급을 지원하고 있으니 언제든 연락 주시기 바랍니다.
 
 ***
 
