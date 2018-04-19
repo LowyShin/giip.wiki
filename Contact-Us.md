@@ -9,7 +9,8 @@ Please, contact to us any kind of relationship.
 
 ***
 
-弊社には英語と日本語のネイティブスピーカーがございます。お気軽にご連絡ください。ご希望の言語で対応させて頂きます。
+弊社には英語と日本語のネイティブスピーカーが対応させて頂いております。
+ご質問などは気軽にご連絡ください。
 下記の情報をご記入頂くともっと詳しい対応ができると思います。
 ご記入頂いた情報はサポートのみお使い頂きます。
 
@@ -30,8 +31,8 @@ gas가 필요하신 분은 메일을 주시면 충전 방법을 안내해 드리
 
 ***
 
-* Email address
-* Your name
+* Reply email address
+* Your name(or nick name)
 
 
 * Mail to us :  [contact@littleworld.net](mailto:contact@littleworld.net)
