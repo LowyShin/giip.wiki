@@ -14,7 +14,7 @@ Service Page : http://giip.littleworld.net
 * [[Register giipAgent on Linux]]
 
 
-* [[contact to us|Partners]]
+* [contact to us](https://github.com/LowyShin/giip/wiki/Contact-Us)
 * [[Join Partner]]
 * [[Promotion]]
 
