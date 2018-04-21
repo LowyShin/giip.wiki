@@ -3,7 +3,7 @@
 * API Name
  * KVS Put
 * URI
- * http://giip.littleworld.net/API/kvs/put
+ * http://giipapi.littleworld.net/API/kvs/put
 * Input Parameter
  * sk varchar(100)
    * Secret Key from giip Secret key management page.
