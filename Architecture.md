@@ -1,3 +1,10 @@
+giip separate all modules for huge system and redundancy.
+
+example, giip can expand API server when too many API requests.
+
+giip provide market place. If you have experience of system management, then sell your knowledge!
+
+
 ![alt text][giipArchitecture]
 
 ![alt text][giipMessageQueue]
