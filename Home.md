@@ -1,7 +1,15 @@
-Service Page : http://giip.littleworld.net
-
+Service Page : http://giipweb.littleworld.net
 
 ## [[giip Introduction|Introduction]]
+### Do not login server any more!!
+
+* giip help your server management automation and works for engineer.
+* giip works every cloud and legacy servers and windows, linux, unix OS.
+* giip can get unstructured data format by KVS API, any device like drone and robots and IoT devices, etc.
+* giip can work machine learning from KVS(Key Value Store) data by any systems and devices.
+
+It is not monitoring system. 
+We do work like system engineer, and we can think by machine learning and deep learning. 
 
 ![alt text][giip-concept-AISE]
 
