@@ -35,6 +35,6 @@ endt="20180102"
 
 # Send to API Server =========================================
 qs="sk=$sk&type=lssn&key=$key&factor=$factor&stdt=$stdt&endt=$endt&otype=json"
-APIURL="http://giip.littleworld.net/api/kvs/factor/get/range?$qs"
+APIURL="http://giipapi.littleworld.net/api/kvs/factor/get/range?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```
