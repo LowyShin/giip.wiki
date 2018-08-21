@@ -3,7 +3,7 @@
 * API Name
  * KVS Put
 * URI
- * http://giipapi.littleworld.net/API/kvs/flot
+ * http://giipapi.littleworld.net/API/kvs/flot/get
 * Input Parameter
  * sk varchar(100)
    * Secret Key from giip Secret key management page.
@@ -18,6 +18,10 @@
  * value nvarchar(4000)
    * You can input any data by standard JSON type
 
+* Example (URL)
+```bash
+http://giip01.littleworld.net/api/kvs/flot/get?at=390eaf37dbc69998aae2bd66bdf383c49158c38f7986ce0bbc&type=lssn&key=70901&factor=CONNECTIONCOUNT&attrib=ESTABLISHED&otype=flot
+```
 * Example (Shell Script)
 ```shell
 sk="fkewjfkelwjkfjwel"
