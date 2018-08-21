@@ -5,8 +5,8 @@
 * URI
  * http://giipapi.littleworld.net/API/kvs/flot/get
 * Input Parameter
- * sk varchar(100)
-   * Secret Key from giip Secret key management page.
+ * at varchar(100)
+   * Access Token from giip Secret key management page.
  * type varchar(32)
    * Fixed character "lssn"
     * Logical Server identity number (You can see logical server detail page). This version only can use "lssn"
