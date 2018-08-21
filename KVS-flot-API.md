@@ -2,7 +2,7 @@
 * Description
   * Get factor list by logical server
 * API URL
-  * http://giip.littleworld.net/api/kvs/flot/get?at=<access token>&type=lssn&key=70901&factor=<factor>&attrib=<attribute>&otype=json
+  * `http://giip.littleworld.net/api/kvs/flot/get?at=<access token>&type=lssn&key=70901&factor=<factor>&attrib=<attribute>&otype=json`
 * Parameter
   * at
     * Access Token by giip
