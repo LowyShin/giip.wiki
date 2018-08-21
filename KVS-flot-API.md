@@ -1,22 +1,23 @@
-## KVS flot API
+## /API/kvs/flot/get
+* Description
+  * Get factor list by logical server
+* API URL
+  * http://giip.littleworld.net/api/kvs/flot/get?at=390eaf37dbc69998aae2bd66bdf383c49158c38f7986ce0bbc&type=lssn&key=70901&factor=CONNECTIONCOUNT&attrib=ESTABLISHED&otype=json
+* Parameter
+  * at
+    * Access Token by giip
+  * type
+    * fixed value "lssn"
+  * key
+    * Server Number by giip
+  * factor
+    * Model Schema from Server
+  * attrib
+    * FieldName from Model Schema
+  * otype
+    * Output type
+    * ex) json
 
-* API Name
- * KVS Put
-* URI
- * http://giipapi.littleworld.net/API/kvs/flot/get
-* Input Parameter
- * at varchar(100)
-   * Access Token from giip Secret key management page.
- * type varchar(32)
-   * Fixed character "lssn"
-    * Logical Server identity number (You can see logical server detail page). This version only can use "lssn"
- * key varchar(100)
-   * Put lssn logical server identity number.
-    * You can see from logical server detail page.
- * factor varchar(32)
-   * Checking unit name. Factor is same as category
- * value nvarchar(4000)
-   * You can input any data by standard JSON type
 
 * Example (URL)
 ```bash
