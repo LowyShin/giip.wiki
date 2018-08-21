@@ -10,6 +10,7 @@
 
 ## KVS API
 * [[KVS put API]]
+* [[KVS flot API]]
  * You can put any system information and trigger and get message or do server action using KVS API
  * more example : [examples](/LowyShin/giip/tree/gh-pages/giipscripts)
 * [getKVSAttrib](getKVStoJSON) : Get attribute value you triggered.
