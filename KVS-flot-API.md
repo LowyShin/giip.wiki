@@ -29,8 +29,9 @@ at="390eaf37dbc69998aae2bd66bdf383c49158c38f7986ce0bbc"
 type="lssn"
 key="70901"
 factor="CONNECTIONCOUNT"
-value="[{\"NIC Name\":\"eth0\",\"Out bound\":30000},{\"NIC Name\":\"eth1\",\"Out bound\":10000}]"
-qs="sk=$sk&type=$type&key=$lssn&factor=$factor&value=$valueJSON"
+attrib="ESTABLISHED"
+otype="flot"
+qs="at=$at&type=$type&key=$lssn&factor=$factor&attrib=$attrib&otype=$otype"
 wget "http://giip.littleworld.net/API/kvs/flot?$qs"
 ```
 
