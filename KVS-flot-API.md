@@ -32,7 +32,7 @@ factor="CONNECTIONCOUNT"
 attrib="ESTABLISHED"
 otype="flot"
 qs="at=$at&type=$type&key=$lssn&factor=$factor&attrib=$attrib&otype=$otype"
-wget "http://giip.littleworld.net/API/kvs/flot?$qs"
+wget "http://giip.littleworld.net/API/kvs/flot/get?$qs"
 ```
 
 * Example (PHP)
