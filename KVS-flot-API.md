@@ -21,7 +21,7 @@
 
 * Example (URL)
 ```bash
-http://giip01.littleworld.net/api/kvs/flot/get?at=390eaf37dbc69998aae2bd66bdf383c49158c38f7986ce0bbc&type=lssn&key=70901&factor=CONNECTIONCOUNT&attrib=ESTABLISHED&otype=flot
+http://giipapi.littleworld.net/api/kvs/flot/get?at=390eaf37dbc69998aae2bd66bdf383c49158c38f7986ce0bbc&type=lssn&key=70901&factor=CONNECTIONCOUNT&attrib=ESTABLISHED&otype=flot
 ```
 * Example (Shell Script)
 ```shell
@@ -32,7 +32,7 @@ factor="CONNECTIONCOUNT"
 attrib="ESTABLISHED"
 otype="flot"
 qs="at=$at&type=$type&key=$lssn&factor=$factor&attrib=$attrib&otype=$otype"
-wget "http://giip.littleworld.net/API/kvs/flot/get?$qs"
+wget "http://giipapi.littleworld.net/API/kvs/flot/get?$qs"
 ```
 
 * Example (PHP)
@@ -45,7 +45,7 @@ attrib="ESTABLISHED"
 otype="flot"
 qs="at=$at&type=$type&key=$lssn&factor=$factor&attrib=$attrib&otype=$otype"
 
-$url = "http://giip.littleworld.net/API/kvs/flot/get?$qs";
+$url = "http://giipapi.littleworld.net/API/kvs/flot/get?$qs";
 $curl = curl_init($url);
 $options = array(
   //HEADER
