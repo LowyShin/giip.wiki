@@ -21,15 +21,15 @@
 
 * Example (URL)
 ```bash
-http://giipapi.littleworld.net/api/kvs/flot/get?at=<secretkey>&type=lssn&key=70901&factor=CONNECTIONCOUNT&attrib=ESTABLISHED&otype=flot
+http://giipapi.littleworld.net/api/kvs/flot/get?at=<your secret key>&type=lssn&key=70901&factor=CONNECTIONCOUNT&attrib=ESTABLISHED&otype=flot
 ```
 * Example (Shell Script)
 ```shell
-at="390eaf37dbc69998aae2bd66bdf383c49158c38f7986ce0bbc"
+at="<your secret key>"
 type="lssn"
-key="70901"
-factor="CONNECTIONCOUNT"
-attrib="ESTABLISHED"
+key="<your logical server sn.>"
+factor="<your KVS Factor>"
+attrib="<your KVS Attribute>"
 otype="flot"
 qs="at=$at&type=$type&key=$lssn&factor=$factor&attrib=$attrib&otype=$otype"
 wget "http://giipapi.littleworld.net/API/kvs/flot/get?$qs"
@@ -37,11 +37,11 @@ wget "http://giipapi.littleworld.net/API/kvs/flot/get?$qs"
 
 * Example (PHP)
 ```php
-at="390eaf37dbc69998aae2bd66bdf383c49158c38f7986ce0bbc"
+at="<your secret key>"
 type="lssn"
-key="70901"
-factor="CONNECTIONCOUNT"
-attrib="ESTABLISHED"
+key="<your logical server sn.>"
+factor="<your KVS Factor>"
+attrib="<your KVS Attribute>"
 otype="flot"
 qs="at=$at&type=$type&key=$lssn&factor=$factor&attrib=$attrib&otype=$otype"
 
