@@ -21,7 +21,7 @@
 
 * Example (URL)
 ```bash
-http://giipapi.littleworld.net/api/kvs/flot/get?at=390eaf37dbc69998aae2bd66bdf383c49158c38f7986ce0bbc&type=lssn&key=70901&factor=CONNECTIONCOUNT&attrib=ESTABLISHED&otype=flot
+http://giipapi.littleworld.net/api/kvs/flot/get?at=<secretkey>&type=lssn&key=70901&factor=CONNECTIONCOUNT&attrib=ESTABLISHED&otype=flot
 ```
 * Example (Shell Script)
 ```shell
