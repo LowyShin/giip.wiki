@@ -1,5 +1,8 @@
 ## system information API
 
+* Base URL : http://giipapi.littleworld.net
+  * If you does not use api domain, it return no response.
+
 ## Basic System API
 * [[getServerList]] : You can get logical server list.
 * [[SysInfoUpdate]] : You can get logical server detail information.
