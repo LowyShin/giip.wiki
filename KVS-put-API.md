@@ -26,7 +26,7 @@ key="55"
 factor="NetworkTraffic"
 value="[{\"NIC Name\":\"eth0\",\"Out bound\":30000},{\"NIC Name\":\"eth1\",\"Out bound\":10000}]"
 qs="sk=$sk&type=$type&key=$lssn&factor=$factor&value=$valueJSON"
-wget "http://giip.littleworld.net/API/kvs/put?$qs"
+wget "http://giipapi.littleworld.net/API/kvs/put?$qs"
 ```
 
 * Example (PHP)
@@ -38,7 +38,7 @@ factor="NetworkTraffic";
 value="[{\"NIC Name\":\"eth0\",\"Out bound\":30000},{\"NIC Name\":\"eth1\",\"Out bound\":10000}]";
 qs="sk=$sk&type=$type&key=$lssn&factor=$factor&value=$valueJSON";
 
-$url = "http://giip.littleworld.net/API/kvs/put?$qs";
+$url = "http://giipapi.littleworld.net/API/kvs/put?$qs";
 $curl = curl_init($url);
 $options = array(
   //HEADER
