@@ -20,9 +20,9 @@
 
 * Example (Shell Script)
 ```shell
-sk="fkewjfkelwjkfjwel"
+sk="<secret key from your service>"
 type="lssn"
-key="55"
+key="<logical server sn>"
 factor="NetworkTraffic"
 value="[{\"NIC Name\":\"eth0\",\"Out bound\":30000},{\"NIC Name\":\"eth1\",\"Out bound\":10000}]"
 qs="sk=$sk&type=$type&key=$lssn&factor=$factor&value=$valueJSON"
@@ -31,9 +31,9 @@ wget "http://giipapi.littleworld.net/API/kvs/put?$qs"
 
 * Example (PHP)
 ```php
-sk="fkewjfkelwjkfjwel";
+sk="<secret key from your service>";
 type="lssn";
-key="55";
+key="<logical server sn>";
 factor="NetworkTraffic";
 value="[{\"NIC Name\":\"eth0\",\"Out bound\":30000},{\"NIC Name\":\"eth1\",\"Out bound\":10000}]";
 qs="sk=$sk&type=$type&key=$lssn&factor=$factor&value=$valueJSON";
