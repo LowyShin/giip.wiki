@@ -4,8 +4,6 @@ You can put any information into giip KVS through RESTful API.
 
 * [KVS put API Spec](KVS put API)
 
-You can see KVS data and set messaging in [[Trigger management]] page.
-
 
 ### Examples
 * Shell Script
