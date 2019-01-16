@@ -1,22 +1,22 @@
 ## KVS Put API
 
 * API Name
- * KVS Put
+  * KVS Put
 * URI
- * /API/kvs/put
+  * /API/kvs/put
 * Input Parameter
- * sk varchar(100)
-   * Secret Key from giip Secret key management page.
- * type varchar(32)
-   * Fixed character "lssn"
-    * Logical Server identity number (You can see logical server detail page). This version only can use "lssn"
- * key varchar(100)
-   * Put lssn logical server identity number.
-    * You can see from logical server detail page.
- * factor varchar(32)
-   * Checking unit name. Factor is same as category
- * value nvarchar(4000)
-   * You can input any data by standard JSON type
+  * sk varchar(100)
+    * Secret Key from giip Secret key management page.
+  * type varchar(32)
+    * Fixed character "lssn"
+      * Logical Server identity number (You can see logical server detail page). This version only can use "lssn"
+  * key varchar(100)
+    * Put lssn logical server identity number.
+      * You can see from logical server detail page.
+  * factor varchar(32)
+    * Checking unit name. Factor is same as category
+  * value nvarchar(4000)
+    * You can input any data by standard JSON type
 
 * Example (Shell Script)
 ```shell
