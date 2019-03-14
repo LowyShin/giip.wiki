@@ -24,9 +24,20 @@ sk="<secret key from your service>"
 type="lssn"
 key="<logical server sn>"
 factor="NetworkTraffic"
+
+# you can change condition for put kvs
+CntProc=1
+
+# json body
 value="[{\"NIC Name\":\"eth0\",\"Out bound\":30000},{\"NIC Name\":\"eth1\",\"Out bound\":10000}]"
-qs="sk=$sk&type=$type&key=$lssn&factor=$factor&value=$valueJSON"
-wget "http://giipapi.littleworld.net/API/kvs/put?$qs"
+
+# Send to KVSAPI Server =========================================
+qs="sk=$sk&type=lssn&key=$lssn&factor=$factor&value=$valueJSON"
+lwAPIURL="http://giipai.littleworld.net/API/kvs/kvsput.asp"
+if [ $CntProc > 0 ]; then
+    curl -k -w '\n' "$lwAPIURL" --data "$qs" -XPOST
+fi
+
 ```
 
 * Example (PHP)
