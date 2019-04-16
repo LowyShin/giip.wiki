@@ -3,6 +3,7 @@ Go to giip service Page : http://giipweb.littleworld.net
 Sample automation scripts : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
 
 GIIP Token : https://etherscan.io/token/0x33be026eff080859eb9dfff6029232b094732c52
+If you want get GIIP, contact us any time!
 
 Other Languages
 
