@@ -1,114 +1,131 @@
 Service Page : http://giipweb.littleworld.net
 
+***
+
+We launched GIIP token!!
+
+Token exchanges : https://tokenjar.io/GIIP
+
 Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416-141149519
 
-Token sales : https://tokenjar.io/GIIP
 
-## [[giip Introduction|Introduction]]
-### Do not login server any more!!
+# giip
 
-* giip help your server management automation and works for engineer.
-* giip works every cloud and legacy servers and windows, linux, unix OS.
-* giip can get unstructured data format by KVS API, any device like drone and robots and IoT devices, etc.
-* giip can work machine learning from KVS(Key Value Store) data by any systems and devices.
+We opened wiki in github to share knowledge and scripts for giip.
 
-It is not monitoring system. 
-We do work like system engineer, and we can think by machine learning and deep learning. 
+Wiki in English : https://github.com/LowyShin/giip/wiki (giip related operation scripts can be found here)
 
-![alt text][giip-concept-AISE]
+Wiki in Japanese: https://github.com/LowyShin/giipdoc-ja/wiki
 
-**giip** is **Engine** that provide all type of cloud/legacy infrastructure management automation.
+## Overview
 
-The goal of **giip** is **None human Data Center! (Data center whole manage automation)**
+How do we design to fully automate operation on all kinds of devices in the world (i.e. Robots, Drones, IoT devices, Server, PC, Mobile device)?
 
-* We can manage Legacy/Cloud servers at single UI.
-* We can manage servers on any cloud providers and any hypervisors.
-* If you using AWS container service or CHEF(http://getchef.com) automation, giip help your operation and management.
-* If you want get system variables or database data as logging, easy to logging and triggering by giip KVS
+We look at DevOps systems from developers’ point of view as most of them are planned and developed by developers. Because of that, even though we develop system operation tools with DevOps, they can’t cover huge system. We have to do some in manual way or do sharding. Then, what would be the system like if system architecture designs DevOps? 
 
-![alt text][giip-intro-position]
 
-We suggest this platform for managing all Cloud/Legacy infrastructure.
+Here is the operation system architecture that has been continuously improved since 2007 while operating large scale system like financial system in SFI(SONY Finance International), system operation for massive multiplayer online games and fight with crackers in Nexon, network management for service that has more than 300Gbps instant traffic like LoL(League of Legends), ISP network operation as big as backbone of country, and big cloud services operation.
 
-* Automation : Your works will be automated by giip. And you may spend the time for your future.
-* Platform : We provide all type of infrastructure and solutions and script by market place
-* Ecosystem : You can sell your script as cloud service by our script market place.
+That's why born of giip engine.
 
-## [[giip Architecture|Architecture]]
+Below is our philosophy for the engine that we has continuously built and updated for more than 10 years. 
+
+## KVS (Key Value Store)
+
+KVS concept is implemented to collect data from any system, and to use unstructured data type JSON like database. Most of system operators have experience of struggling to match data format or use different tools, and probably struggling at the moment as well.
+It is the first operation system that you can manage intuitively, that displays data to screen as if you see it from server, even if the data is in a different format from different OS (Linux, Windows, Mac OS, HP-UX, AIX, Solaris, etc).
+
+![giip KVS:Key value store][Trigger Graph]
+
+## MSA (Microservice Architecture)
+
+All functionality can be separated, or removed. It is designed completely based on MSA, so it is easy to apply new technology, and function failure would not lead to service failure. You can extract some of functionality from giip and use it for other system. It’s also possible to create a new service by connecting some giip functionality. 
 
 ![alt text][giipArchitecture]
-giip Architecture is based on platform. 
-So we just provide 
 
-* Authentication
- * giip link all type of oauth authentication.
- * If you have your own authentication, you can connect by our API.
-* Gathering
- * giip gather all type of information by infrastructure
- * You can gather the system information and make trigger and get notice and do work automate!
- * giip support JSON type data.
- * giip support RESTful API
-* Messaging Queue
- * If you want to get notification at any condition of infrastructure, you can get notification by giip.
-* Measuring
- * If you have a solution that can not porting to cloud, then just connect to us. You can provide to customer as cloud service.
+## MVC (Model View Controller)
 
-## [[Service Feature]]
+There are source code classification algorithms like MVC or MVP. In giip we have original MVC. With other development framework’s MVC, we had to choose View, Model, and Controllers all based on the framework. However with giip we can put each Model or View with totally different framework together. You can use giip as a new service by purchasing Bootstrap theme, copying and customizing API. You can use as RDBMS. It is also easy to utilize with NoSQL.
 
-![alt text][Logical Server Detail]
+## Scale out ＆ Redundancy
 
-* Convenient register of server resources
-* Periodic checks feature
-* Countermeasure against the sign of server errors
-* Manage all resources in one place with cloud and legacy servers!
-* RESTful API support
-* IT Infra & solution eco-system
-* Various management point offer
-* Central automation control
+Some developers think that integrated source management is an old way. However Amazon and GREE, that runs more than 10,000 servers, deploy integrated source to many servers, and enable only necessary functionality among them. By doing that, we can deploy clients to hundreds of servers, and we can enable API functionality on other 1/3 servers, that are used for other purpose and still have capacity, so we can scale out and implement redundancy.
 
-## [[Quick Start Manual]]
+## GLB (Global Load Balancer)
 
-## [[KVS]] 
-the Key Value Store for system information
+Load balance can be implemented to all resources in all over the world like servers in various geographical locations (U.S.A or Europe) by using GLB(Someone calls GSLB). New scalability and distribution concept has been applied that could not be done with existing L4 like DSR.
 
-![alt text][Trigger Graph]
+## RPA (Robotics Process Automation)
 
-## [[API]]
+giip engine was designed in 2007 based on experience on automated operation system. i.e. HITACHI JobNet, JP1, Senju, BMC Control-M, and so on.
+We have base structure that is designed for perfect RPA as human. It is totally different from other products that forcefully add RPA feature to existing solutions. Human like mouse movement and screen recognition as it is controlled by utilizing many user input tools like Autohotkey, Selenium, and Jmeter to implement real user actions.
 
-giip uses RESTful API, you can import to your own tool any giip factor.
-If you cannot find factor, ask to us anytime.
+![giip AI management][giip-concept-AISE]
 
-## [[Automation]]
+## CQE(Command Queue Engine)
 
-Essential of giip is automation.
+CQE defines what jobs clients do, and manages execution according to conditions. It is giip original engine that is designed to manage jobs for many different scenarios, like checking specific server failure via mobile device, sending commands to which laptop to handle, having the laptop remotely control the server, or which media to save regular backups after local compression and sending them to networks.
 
-## [[Message Queue Service(Notification Service)|Messaging(Notification Service)]]
+## MQE(Message Queue Engine)
 
-![alt text][giipMessageQueue]
+It is giip original message queue engine that resolved MQTT’s weakness. It exchanges data with JSON method. Even if there are many things to process, because it follows FIFO, even when using like RDBMS cache it can process fast like Async method. Also a client with network authorization (for example via Secret Key) can receive information and makes a decision or reports. It is easy to make graphs or statistics using KVS. If it is difficult to compile statistics with JSON data format because of format issue, it can parse JSON data regularly to change format that works better with graphs. It is easier to create dashboards or reports by integrating data with graph tool based on JSON data like Morris.js, jqplot. 
 
-You can get information the result of job to your mail.
+![giip Message Queue Engine][giipMessageQueue]
 
-## [[Competition]]
+## Open source
 
-![alt text][giipCompetition]
+It is made with MSA structure, so it can be connected with many open sources like Openstack, kubernetes, Node.js, Bootstrap, ELK(Elastic Logstash Kibana), and EFK(Elastic Fluentbit, Kibana). When using open sources you can exclude some features that are already in giip. Inversely, you can extract some of giip features and use open sources as base.
 
-## [[Operation & Administration Tips|Operation & Administration]]
+See also, https://www.slideshare.net/LowyShin/giip-engine-open-source-revolution
 
-[[Register giipAgent on Linux]]
+## MarketPlace
 
-## On-premise Edition
+You can create scripts with your system operation knowhow and sell them. 
+If a simple backup script is 0.01USD per execution, and if customer execute once a day it would be 0.3USD per month. There are tools that are normally difficult to install/set up like MongoDB, or Hadoop, but you can easily install to your serves by selecting it from market place and deploying. You don’t need all knowledge but need only knowledge that helps your business, then for rest of it you can request other people who have experience with low price. The most suitable system operation tools for global business will be provided. For system engineers, you used to be paid for hours that you worked, but now once you upload your knowhow you can create unlimited value.
 
-If you have security issue, we provide your own environment and located your data center or cloud center
-Please, [[contact to us|Partners]]
+Marketplace : http://giipweb.littleworld.net/view/SMAHTML/MPScriptList.asp
 
-## Roadmap
+## MLE(Machine Learning Engine)
 
-* 2016.4Q. **System analysis phase**. Find service down before catch server error using machine learning by **logistic regression algorithm**.
-* 2017.1Q. **Predict phase**. We notice and suggest official KB(knowledge base) for error point when before the failure occurred.
-* 2017.2Q. **Data center management automation**. We provide fully management automation that merged giip automation and predict service.
-* 2017.3Q. **Ecosystem phase**. Open market place of **management knowledge(giip automation script)**, 3rd party solution, infrastructure.
+For machine learning functionality we still use CQE and MQE, but we have been improving marketplace while considering structure that connects GPU resources provider, machine learning algorithm provider, and recourses consumers. Since it is designed based on MSA completely, it is taking time. However, sensitive data like life insurance, app data, or stock related data process is being customized on giip engine. With these knowhow, market place will be evolved and connect resources, knowledge, and clients.
 
-## [[Join Partner]]
+## Is giip for me?
+
+Now saying real examples.
+
+We have a client who is using AWS(Amazon Web Service). Development server and VMs which installed giip Agent were in internal local IP environment. Giip can still do integrated management in this environment. One day, we received CS call from this client. The client could not connect to server with ssh from anywhere, because the client applied iptables to AWS VM without IP address for remote connection by mistake. AWS replied to the client that they need to create new VM. However fortunately giip agent was running, we could send remote command “service iptables stop (systemctl stop firewalld on CentOS7)”. The client was finally able to connect.
+
+As you can see, there are many things that cannot be done with basic tools provided by cloud service providers. Also in many situations, it can be used within the rule defined by the providers. Furthermore, you cannot manage internal development server together which has local IP address. There is no tool for domain based service like Azure as IP address is changed frequently. We had experienced difficulty in many operation environments. That’s why we could build giip to do integrated management in these environments.
+
+Many of CSB(Cloud Service Brokerage), CMP(Cloud Management Platform) services just connect each cloud providers’ API. People who really run systems do not use these. These are just to show, and created by people who do not have experience on system operation. What is important is not just creating VM. The most important thing is whether the service on VM or PM is running properly or not.
+
+One user said that giip has a charm that he simply cannot stop using it. You can also recreate UI and manage only with API as if it is your personalized tool. Would you like to try giip? 
+
+
+## Looking for Partners 
+
+We are looking for individuals or companies who would like to improve giip together! Please contact us. We can share environment and source.
+It is free if you create scripts by yourself to operate for your system. Plus, if you standardize scripts and upload to market place, you can earn money. Are you creating scripts? We can work together and share your experience with the whole world.
+ 
+
+Please contact giip for any inquiry, partner, or advertisement.
+
+[Contact Us](https://github.com/LowyShin/giip/wiki/Contact-Us)
+
+
+## Token Sales
+
+Token exchanges : https://tokenjar.io/GIIP
+
+Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416-141149519
+
+1 gas = 0.0005 GIIP
+
+For token purchase, collaboration, token development (ERC20, ERC721, etc)
+
+[Contact Us](https://github.com/LowyShin/giip/wiki/Contact-Us)
+
+
 
 
 [giip-concept-AISE]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/giip-PP-Intro-AISE02.png "giip-concept-AISE"
