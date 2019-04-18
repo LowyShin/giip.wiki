@@ -1,6 +1,6 @@
 Service Page : http://giipweb.littleworld.net
 
-Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416
+Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416-141149519
 
 Token sales : https://tokenjar.io/GIIP
 
