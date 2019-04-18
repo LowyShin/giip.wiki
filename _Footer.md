@@ -6,7 +6,7 @@ GIIP Token : https://etherscan.io/token/0x33be026eff080859eb9dfff6029232b094732c
 
 Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416-141149519
 
-Token sales : https://tokenjar.io/GIIP
+Token exchanges : https://tokenjar.io/GIIP
 
 If you want get GIIP, contact us any time!
 
