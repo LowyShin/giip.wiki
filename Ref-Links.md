@@ -31,6 +31,11 @@
 * AWS Machine Learning
   * https://aws.amazon.com/machine-learning/
 
+## Automation & RPA
+
+* jenkins - server work automation
+  * https://jenkins.io/
+
 ## Infrastructure
 
 * Openstack
