@@ -36,5 +36,5 @@
 
 ## messaging
 
-# slack - group messanger
+* slack - group messanger
   * https://slack.com/
