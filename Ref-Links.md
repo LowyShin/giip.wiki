@@ -1,9 +1,9 @@
 ## bootstrap
 
-* bootstrap generator : 
-  * https://pingendo.com/
 * bootstrap theme (Admin & Dashboard)
   * https://themes.getbootstrap.com/product-category/admin-dashboard/
+* bootstrap page generator : 
+  * https://pingendo.com/
 
 ## JSON chart/graph data visualization
 
