@@ -29,9 +29,9 @@
 
 ## co-work, groupware
 
-# trello - ticket management
+* trello - ticket management
   * https://trello.com/
-# asana - ticket management
+* asana - ticket management
   * https://asana.com/
 
 ## messaging
