@@ -17,6 +17,11 @@
 * Apache Drill
   * https://drill.apache.org/
 
+## ML(Machine Learning)
+
+* AWS Machine Learning
+  * https://aws.amazon.com/machine-learning/
+
 ## Infrastructure
 
 * Openstack
