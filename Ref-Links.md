@@ -5,8 +5,12 @@
 * bootstrap theme (Admin & Dashboard)
   * https://themes.getbootstrap.com/product-category/admin-dashboard/
 
-## JSON chart/graph
+## JSON chart/graph data visualization
 
+* tableau - data visualization
+  * https://www.tableau.com
+* D3 - data visualization
+  * https://d3js.org/
 * Morris.js JSON Graph
   * https://morrisjs.github.io/morris.js/
 * jqplot json chart
@@ -16,6 +20,11 @@
 
 * Apache Drill
   * https://drill.apache.org/
+
+## Data gathering
+
+* Elastic stack - system data and log gather and visual
+  * https://www.elastic.co/
 
 ## ML(Machine Learning)
 
