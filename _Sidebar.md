@@ -10,7 +10,7 @@ Service Page : http://giip.littleworld.net
 * [[Automation]]
 * [[Message Queue Service(Notification Service)|Messaging(Notification Service)]]
 * [[Competition]]
-* [[Operation & Administration Tips|Operation & Administration]]
+* [[Automation Tips]]
 * [[Register giipAgent on Linux]]
 
 
