@@ -2,6 +2,11 @@
 
 ## Linux
 
+### SSH
+
+* connect server by ssh with no password(jp)
+  * https://qiita.com/m1220/items/9dc3856bbcf985577023
+
 ### File control
 
 * split & merge(combine) files
