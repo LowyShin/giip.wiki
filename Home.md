@@ -1,5 +1,10 @@
 Service Page : http://giipweb.littleworld.net
 
+Documentation : 
+  * English : https://github.com/LowyShin/giip/wiki
+  * Japanses : https://github.com/LowyShin/giipdoc-ja/wiki
+  * Korean : https://github.com/LowyShin/giipdoc-ko/wiki
+
 ***
 
 We launched GIIP token!!
