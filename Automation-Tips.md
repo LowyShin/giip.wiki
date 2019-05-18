@@ -13,3 +13,12 @@
   * https://www.ostechnix.com/split-combine-files-command-line-linux/
 * split files with options(jp)
   * https://uxmilk.jp/8584
+
+## Windows
+
+### github
+
+recent git application does not support windows 2008 server. download below and downgrade git ssh
+
+* https://github.com/git-for-windows/git/releases/tag/v2.16.1.windows.1
+  * resolve this error message : fatal: full write to remote helper failed: Broken pipe
