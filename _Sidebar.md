@@ -1,6 +1,7 @@
 Service Page : http://giipweb.littleworld.net
 
 * [[Home]]
+* [[for PoC]]
 * [[giip Introduction|Introduction]]
 * [[giip Architecture|Architecture]]
 * [[Service Feature]]
