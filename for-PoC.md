@@ -20,6 +20,6 @@ If you want PoC of giip, then check below.
   * get closed status by Word2Vec or Doc2Vec
 
 
-if you want PoC. Contact us please.
+if you want PoC. [Contact us](https://github.com/LowyShin/giip/wiki/Contact-Us) please.
 
 
