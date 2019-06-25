@@ -14,6 +14,11 @@
 * split files with options(jp)
   * https://uxmilk.jp/8584
 
+### Configuration
+
+* Change JAVA_HOME path
+  * https://www.cyberciti.biz/faq/linux-unix-set-java_home-path-variable/
+
 ## Windows
 
 ### github
