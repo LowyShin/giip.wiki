@@ -19,7 +19,7 @@ Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-g
 
 # Introduce
 
-Customer want server works and development as DevOps, etc. but then want waste money.
+Customer want server works and development as DevOps, etc. but then use waste money.
 
 SIer want get more money from customer for server works, and development, etc.
 
@@ -28,7 +28,7 @@ How can reduce their gap?
 We think GIIP token for it!
 
 Customer pay their budget. 
-And worker can get their pair work revenue by GIIP token.
+And worker can get their fair work revenue by GIIP token.
 
 If worker need money as soon as possible, then worker sales GIIP token to market cheaper.
 If worker does not need money soon, then worker sales GIIP token good price position on market.
