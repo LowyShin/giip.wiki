@@ -14,6 +14,7 @@ Token exchanges : https://tokenjar.io/GIIP
 Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416-141149519
 
 ![giip Token Economy][giiptokeneconomy]
+[giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
 
 # Introduce
 
@@ -153,7 +154,6 @@ For token purchase, collaboration, token development (ERC20, ERC721, etc)
 
 
 
-[giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
 [giip-concept-AISE]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/giip-PP-Intro-AISE02.png "giip-concept-AISE"
 [giip-concept]: /LowyShin/giip/blob/gh-pages/images/ss/giip_intro02.png "giip-concept"
 [giip-intro-position]: /LowyShin/giip/blob/gh-pages/images/ss/giip_position1607.png "giip-intro-position"
