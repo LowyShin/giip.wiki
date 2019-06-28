@@ -14,6 +14,7 @@ Token exchanges : https://tokenjar.io/GIIP
 Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416-141149519
 
 ![giip Token Economy][giiptokeneconomy]
+
 [giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
 
 # Introduce
