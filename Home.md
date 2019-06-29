@@ -17,27 +17,22 @@ Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-g
 
 [giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
 
-# Introduce
+# GIIP ecosystem
 
-Customer want server works and development as DevOps, etc. but then use waste money.
+Clients want more works to be done with lower budget. Engineers want fair price for their work. Over this intense tug of war, legal trouble happens sometimes. How do we fill this gap? 
 
-SIer want get more money from customer for server works, and development, etc.
+GIIP token takes this into consideration and helps satisfy both sides. 
 
-How can reduce their gap?
+Clients order the work with their budget. GIIP receives the order when the budget is reasonable. Engineers complete the work, and get paid with GIIP token.
 
-We think GIIP token for it!
+Engineers can sell GIIP token, and giip uses part of our earning to buy GIIP token. 
+Engineers can sell GIIP token with lower price to get cash sooner, or sell according to giip growth to earn more. 
 
-Customer pay their budget. 
-And worker can get their fair work revenue by GIIP token.
+This ecosystem can be used in any IT outsourcing. In this way, we find a way to compromise even when clients' budget and engineers' expectation are a bit different. 
 
-If worker need money as soon as possible, then worker sales GIIP token to market cheaper.
-If worker does not need money soon, then worker sales GIIP token good price position on market.
+If you need engineers or want to be an engineer, please contact us!
 
-It is any work can fit this ecosystem.
-But we starting on RPA territory. because RPA is best fittable on GIIP ecosystem.
-
-
-# giip
+# giip - RPA engine
 
 We opened wiki in github to share knowledge and scripts for giip.
 
