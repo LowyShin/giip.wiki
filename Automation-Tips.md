@@ -1,5 +1,9 @@
 # Automation Tips form server managements
 
+## Dictionary
+
+* SRE(Site Reliability Enginerring) : https://codezine.jp/article/detail/11002
+
 ## Linux
 
 ### SSH
