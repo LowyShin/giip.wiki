@@ -2,7 +2,7 @@
 
 ## Dictionary
 
-* SRE(Site Reliability Enginerring) : https://codezine.jp/article/detail/11002
+* SRE(Site Reliability Enginerring) : jp - https://codezine.jp/article/detail/11002
 
 ## Linux
 
