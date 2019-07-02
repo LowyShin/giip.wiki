@@ -58,7 +58,9 @@ Below is our philosophy for the engine that we has continuously built and update
 KVS concept is implemented to collect data from any system, and to use unstructured data type JSON like database. Most of system operators have experience of struggling to match data format or use different tools, and probably struggling at the moment as well.
 It is the first operation system that you can manage intuitively, that displays data to screen as if you see it from server, even if the data is in a different format from different OS (Linux, Windows, Mac OS, HP-UX, AIX, Solaris, etc).
 
-![giip KVS:Key value store][Trigger Graph]
+![giip DGF-Data governance farm][giipDGF]
+
+[giipDGF]: https://github.com/LowyShin/giip/blob/gh-pages/images/TA/giip-TA1907-giip%20DGF%20Architecture.png "giip DGF"
 
 ## MSA (Microservice Architecture)
 
