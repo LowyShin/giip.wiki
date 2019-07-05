@@ -4,8 +4,8 @@ Sample automation scripts : https://github.com/LowyShin/giip/tree/gh-pages/giips
 
 Other Languages
 
-* [English](Home)
-* [日本語](https://github.com/LowyShin/giip-ja)
+* [English](https://github.com/LowyShin/giip/wiki)
+* [日本語](https://github.com/LowyShin/giip-ja/wiki)
 * [한국어](https://github.com/LowyShin/giip-ko/wiki)
 
 
