@@ -1,6 +1,7 @@
 Service Page : http://giipweb.littleworld.net
 
-* [[Home]]
+### [[Home]]
+
 * [[for PoC]]
 * [[giip Introduction|Introduction]]
 * [[giip Architecture|Architecture]]
@@ -11,14 +12,18 @@ Service Page : http://giipweb.littleworld.net
 * [[Automation]]
 * [[Message Queue Service(Notification Service)|Messaging(Notification Service)]]
 * [[Competition]]
-* [[Automation Tips]]
 * [[Register giipAgent on Linux]]
 
+### refs
+
+* [[Automation Tips]]
+* [[Ref Links]]
+
+### about
 
 * [contact to us](https://github.com/LowyShin/giip/wiki/Contact-Us)
 * [[Join Partner]]
 * [[Promotion]]
-* [[Ref Links]]
 
 * [[Version History]]
 * [[Other Languages]]
