@@ -31,3 +31,16 @@ recent git application does not support windows 2008 server. download below and 
 
 * https://github.com/git-for-windows/git/releases/tag/v2.16.1.windows.1
   * resolve this error message : fatal: full write to remote helper failed: Broken pipe
+
+### AutoHotKey
+
+* Official site : https://www.autohotkey.com/
+  * CSV Handling Library : https://github.com/hi5/CSV
+
+### UiPath
+
+* Official site : https://www.uipath.com/
+
+### Automation anywhere
+
+* Official site : https://www.automationanywhere.com
