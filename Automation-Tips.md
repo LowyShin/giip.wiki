@@ -49,3 +49,10 @@ recent git application does not support windows 2008 server. download below and 
 ### Automation anywhere
 
 * Official site : https://www.automationanywhere.com
+
+## Data Aceess
+
+### Apache Drill
+
+* Official site : https://drill.apache.org/
+  * SQL Server jdbc plugins : https://www.microsoft.com/en-US/download/details.aspx?id=11774
