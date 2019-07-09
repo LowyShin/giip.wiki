@@ -35,6 +35,11 @@
 
 * jenkins - server work automation
   * https://jenkins.io/
+* Microsoft Windows Workflow Foundation
+  * Basic concept : https://docs.microsoft.com/dotnet/framework/windows-workflow-foundation/fundamental-concepts
+  * Sample Flow : https://docs.microsoft.com/dotnet/framework/windows-workflow-foundation/how-to-create-a-sequential-workflow
+* UiPath
+  * https://www.uipath.com/
 
 ## Infrastructure
 
