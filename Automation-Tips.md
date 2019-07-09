@@ -42,14 +42,6 @@ recent git application does not support windows 2008 server. download below and 
 * Official site : https://www.autohotkey.com/
   * CSV Handling Library : https://github.com/hi5/CSV
 
-### UiPath
-
-* Official site : https://www.uipath.com/
-
-### Automation anywhere
-
-* Official site : https://www.automationanywhere.com
-
 ## Data Aceess
 
 ### Apache Drill
