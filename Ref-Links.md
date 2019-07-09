@@ -16,30 +16,44 @@
 * jqplot json chart
   * http://www.jqplot.com/
 
-## Data access
+## Data
 
-* Apache Drill
-  * https://drill.apache.org/
+### Apache Drill
 
-## Data gathering
+* Official site : https://drill.apache.org/
+  * SQL Server jdbc plugins : https://www.microsoft.com/en-US/download/details.aspx?id=11774
+
+### Data gathering
 
 * Elastic stack - system data and log gather and visual
   * https://www.elastic.co/
 
-## ML(Machine Learning)
+### ML(Machine Learning)
 
 * AWS Machine Learning
   * https://aws.amazon.com/machine-learning/
 
 ## Automation & RPA
 
-* jenkins - server work automation
+### jenkins - server work automation
   * https://jenkins.io/
-* Microsoft Windows Workflow Foundation
+
+### Microsoft Windows Workflow Foundation
   * Basic concept : https://docs.microsoft.com/dotnet/framework/windows-workflow-foundation/fundamental-concepts
   * Sample Flow : https://docs.microsoft.com/dotnet/framework/windows-workflow-foundation/how-to-create-a-sequential-workflow
-* UiPath
-  * https://www.uipath.com/
+
+### AutoHotKey
+
+* Official site : https://www.autohotkey.com/
+  * CSV Handling Library : https://github.com/hi5/CSV
+
+### UiPath
+
+* Official site : https://www.uipath.com/
+
+### Automation anywhere
+
+* Official site : https://www.automationanywhere.com
 
 ## Infrastructure
 
