@@ -11,6 +11,11 @@
 * connect server by ssh with no password(jp)
   * https://qiita.com/m1220/items/9dc3856bbcf985577023
 
+### Cron
+
+* See all user's crontab
+   * `for user in $(cut -f1 -d: /etc/passwd); do echo $user; crontab -u $user -l; done`
+
 ### File control
 
 * split & merge(combine) files
