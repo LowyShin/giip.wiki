@@ -1,87 +1,66 @@
-__# Register first logical server
+## Introduce
 
-1. Add a new Customer
- * Click icon [CUSTOMER MANAGE] on top menu
- * ![Customer Manage](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-CustomerManage.png)
- * Click button [Add a Customer] on customer list page
- * ![Add a Customer](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20a%20Customer.png)
- * input [Customer Code] you want (this code used at other information page)
- * ![Customer Code](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-ss-Customer%20Code.png)
- * input your customer's full name at [Customer Name] box
- * ![Customer Name](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Customer%20name.png)
- * Add a new Secret Key
- * Select customer you created at pull down menu on the screen of top area
- * ![Select Customer](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-TopBar-CustomerSelect.png)
- * Click icon [SECRETKEY] on top menu
- * ![SecretKey](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-SecretKeypng.png)
- * Click button [Add Service] on secret key list page
- * ![Add Service](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20Service.png)
- * Input [Service Code] you want (this code used at other information page)
- * ![Service Code](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Service%20code%20.png)
- * Input full service name at [Service Name] box
- * ![Service Name](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Service%20Name.png)
- * Input service description at [Service Desc] box
- * ![Service Des](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Service%20Desc.png)
- * Click button [Insert record]
- * ![Insert record](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Insert%20record.png)
- * Click [SecretKey Add] on secretkey list page(If you does not create secret key, you cannot using automation on this service group)
-* Add a new logical server
- * Click [Logical Server] on the top menu
- * ![Logical Server](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-LogicalServer.png)
- * Click button [Add Logical Server] on logical server list page
- * ![Add Logical Server](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20Logical%20Server.png)
- * Input [Label] you want.(this label used for recognize logical server)
- * ![Label](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Label.png)
- * Select [Service Group] you created at SECRET KEY management page
- * ![Service Group](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Service%20Group.png)
- * Click the server label you created at logical server list page
- * Click button [giipAgentLinux02.sh]. (if you have windows, clicke [giipAgentWin.wsf])
- * ![giipAgentLinux02.s](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-giipAgentLinux02.sh.png)
- * Copy the script source text of inside box
- * ![inside box](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-inside%20box.png)
-* Register script on managing server
- * connect the server for manage by SSH or etc.
- * Create a file [giipAgent.sh] using the vi command
- * Paste the source of copied by clipboard
- * Save and exit
-* Register on crontab
-  * `* * * * * bash --login -c 'sh /usr/local/scripts/giipAgent.sh'`
-* Register the first your automation script
- * Click icon [Automation] on the top menu
- * ![Automation](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-Automation.png)
- * Click button [Script Management] on queue list page
- * ![Script Management](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20Management.png)
- * Click button [Add a Script] on script list page
- * ![Add a Script](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20a%20Script.png)
- * Input [Script Name] box
- * ![Script Name](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20Name.png)
- * Select [Script type] menu
- * ![Script type](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20type.png)
- * Input [Script Detail] box
- * ![Script Detail](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20Detail.png)
- * Input [Script Source] box
- * ![Script Source](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Script%20Source.png)
- * Click button [Insert record]
- * ![Insert record](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Insert%20record.png)
-* Apply your automation script to server
- * Click icon [Logical Server] on the top menu
- * ![Logical Server](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-MainMenu-LogicalServer.png)
- * Click server label you want
- * ![label](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Label.png)
- * Click button [Add Queue] on logical server detail page
- * ![Add Queue](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Add%20Queue.png)
- * Select menu [Script Name]
- *![Script Name](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-scriptname.png)
- * You may change [Interval]
- *![Interval](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Interval.png)
- * You may change reapeat
- * You may set start date. if blank, auto fill now.
- * You may change Status. default is active
- * You may put additional script for this server at [Custom variables]
- *![Custom variables](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-Custom%20variables.png)
- * Click button [Insert Queue]
- *![Insert Queue](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/giip-SS-insertQue.png)
+This document is for using giip service as user.
 
-Well Done!! You may see working scripts. If does not work, check your server and script.
+## Flow
 
-You can get giip recommend scripts as below.
+1. Open URL on browser(recommend chrome browser)
+  * https://giipasp.azurewebsites.net
+
+2. Click Start button
+  * Register user when you are not have account.
+
+3. Add customer
+  * `Environment > Customers > Add Customer`
+  * Customer is unit of management group, not real customer
+  * If you have many independant services on one company, you may seperate every customer.
+
+4. Add Service
+  * `Environment > Services > Add Service`
+  * Service is unit of automation group.
+  * You man seperate by OS or usage of servers, then use different service code
+  * It is important for automation on giip, we forced recommend make a service and secret key.
+
+5. Add Secret key
+  * `Environment > Services > Service list`
+  * Secret key is depends on service. 
+  * You can not `recover secret key` when you do `re-generate` it. Be careful!
+  * Secret key is key for giip automation. If you seems to use other peoples, you may block by regenerate it.
+
+6. Add Server
+  * `Infrastructure > Logical Servers > Add Server`
+  * You may generate by your server using giipAgent.
+    * Fill sk `giipAgent.cnf` manually.(you can find on `Environment > Services` )
+    * Fill lssn to `0`
+    * execute giipAgent, then you can find lssn is changed, and you can see on giip web manager on your `logical servers`
+
+7. Download giipAgent to your server
+  * Connect ssh to your server.
+  * Download giipAgent
+    * Linux/UNIX : `git clone https://github.com/LowyShin/giipAgentLinux.git`
+    * Windows : `git clone https://github.com/LowyShin/giipAgentWin.git`
+  * Add cron
+    * Linux : `sudo sh giipcronreg.sh`
+    * Windows : add system scheduler `giipAgent.wsf` every 1 min.
+      * If you using ahk(Auto Hot Key), add `giipAgent.ahk` to Startup group.
+
+8. Add Script
+  * `Automation > Script Repository > Add Script`
+  * Fill forms (Sample is linux)
+    * Script Name : `test script`
+    * Script Type : `sh`
+    * Script description : `first my automation`
+    * Script Source : `hostname > ~/hostname.giip.txt`
+  * Click `Save`
+
+9. Apply to your server
+  * `Automation > Script Repository > Script Detail`
+    * You can see your server's hostname, check it.
+  * Click `Save`
+  * if you does not change, this script is executed every 5min.
+
+10. See result
+  * You can find file `hostname.giip.txt` wrote your hostname.
+
+Well done!!
+Contact us if you have any question anytime.
