@@ -33,7 +33,7 @@ value="[{\"NIC Name\":\"eth0\",\"Out bound\":30000},{\"NIC Name\":\"eth1\",\"Out
 
 # Send to KVSAPI Server =========================================
 qs="sk=$sk&type=lssn&key=$lssn&factor=$factor&value=$valueJSON"
-lwAPIURL="http://giipai.littleworld.net/API/kvs/kvsput.asp"
+lwAPIURL="https://giipasp.azurewebsites.net/API/kvs/kvsput.asp"
 if [ $CntProc > 0 ]; then
     curl -k -w '\n' "$lwAPIURL" --data "$qs" -XPOST
 fi
