@@ -150,7 +150,13 @@ For token purchase, collaboration, token development (ERC20, ERC721, etc)
 
 [Contact Us](https://github.com/LowyShin/giip/wiki/Contact-Us)
 
+## History
 
+* 20200309 Lowy
+  * correct when lssn is 0 (New Machine)
+  * correct enforce command case of not reading.
+* 20200306 Lowy
+  * Add [giipAgentUIP](https://github.com/LowyShin/giipAgentUIP) agent using UiPath.
 
 [giip-concept-AISE]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/giip-PP-Intro-AISE02.png "giip-concept-AISE"
 [giip-concept]: /LowyShin/giip/blob/gh-pages/images/ss/giip_intro02.png "giip-concept"
