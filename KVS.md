@@ -2,7 +2,7 @@
 
 You can put any information into giip KVS through RESTful API.
 
-* [KVS put API Spec](KVS put API)
+* [KVS put API Spec](KVS-put-API)
 
 
 ### Examples
