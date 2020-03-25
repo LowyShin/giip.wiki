@@ -3,7 +3,8 @@
 * API Name
   * KVS Put
 * URI
-  * /API/kvs/kvsput.asp
+  * /api/kvs/put
+  * method : POST/GET
 * Input Parameter
   * sk varchar(100)
     * Secret Key from giip Secret key management page.
