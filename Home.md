@@ -7,11 +7,15 @@ Documentation :
 
 ***
 
-We launched GIIP token!!
+# Concept of giip
 
-Token exchanges : https://tokenjar.io/GIIP
+Many server works almost same. but server engineers works manually takes same workload.
 
-Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416-141149519
+I hope gather all work type and categorizing and share each other.
+Then many server works reduce time, and server engineers share their knowledge and it will be more good effect. 
+
+Can you collaborate with me?
+
 
 ![giip Token Economy][giiptokeneconomy]
 
@@ -21,18 +25,18 @@ Token sales information : https://www.slideshare.net/LowyShin/giipentokenjario-g
 
 Clients want more works to be done with lower budget. Engineers want fair price for their work. Over this intense tug of war, legal trouble happens sometimes. How do we fill this gap? 
 
-GIIP token takes this into consideration and helps satisfy both sides. 
+GIIP takes this into consideration and helps satisfy both sides. 
 
 Clients order the work with their budget. GIIP receives the order when the budget is reasonable. Engineers complete the work, and get paid with GIIP token.
 
-Engineers can sell GIIP token, and giip uses part of our earning to buy GIIP token. 
+Engineers can sell GIIP token to giip, and giip uses part of our earning to buy GIIP token. 
 Engineers can sell GIIP token with lower price to get cash sooner, or sell according to giip growth to earn more. 
 
 This ecosystem can be used in any IT outsourcing. In this way, we find a way to compromise even when clients' budget and engineers' expectation are a bit different. 
 
 If you need engineers or want to be an engineer, please contact us!
 
-# giip - RPA engine
+# giip is RPA engine
 
 We opened wiki in github to share knowledge and scripts for giip.
 
@@ -152,6 +156,10 @@ For token purchase, collaboration, token development (ERC20, ERC721, etc)
 
 ## History
 
+* 20200329 Lowy ver 2.1.4
+  * Arrange queued jobs display format
+  * Support UiPath or WWF(Windows Workflow Foundation) xaml file
+  * Add giipAgentUIP for UiPath.
 * 20200309 Lowy
   * correct when lssn is 0 (New Machine)
   * correct enforce command case of not reading.
