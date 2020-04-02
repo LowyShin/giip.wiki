@@ -6,7 +6,7 @@ If not checked, cannot get it.
 ## Verbose
 
 * API URL
-  * https://giipasp.azurewebsites.net/api/kvs/attrib/get?jsoncallback=?
+  * /api/kvs/attrib/get?jsoncallback=?
 * Parameter
   * sk
     * Secret key by giip
@@ -31,7 +31,7 @@ sk="<your secret key>"
 
 # Send to API Server =========================================
 qs="sk=$sk"
-APIURL="https://giipasp.azurewebsites.net/api/kvs/attrib/get?$qs"
+APIURL="https://giipaspi04.azurewebsites.net/api/kvs/attrib/get?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```
 

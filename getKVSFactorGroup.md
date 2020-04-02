@@ -2,7 +2,7 @@
 * Description
   * Get factor list by logical server
 * API URL
-  * https://giipasp.azurewebsites.net/api/kvs/factorgroup/get?jsoncallback=?
+  * /api/kvs/factorgroup/get?jsoncallback=?
 * Parameter
   * sk
     * Secret key by giip
@@ -23,7 +23,7 @@ kkey="111"
 
 # Send to API Server =========================================
 qs="sk=$sk&type=$ktype&key=$kkey&otype=json"
-APIURL="https://giipasp.azurewebsites.net/api/kvs/factor/get?$qs"
+APIURL="https://giipaspi04.azurewebsites.net/api/kvs/factor/get?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```
 

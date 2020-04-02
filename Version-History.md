@@ -1,5 +1,13 @@
 ### Version History
 
+* 2.1.4
+  * Arrange queued jobs display format
+  * Support UiPath or WWF(Windows Workflow Foundation) xaml file
+  * Fix execution policy of giipAgentUIP
+* 2.1.3
+  * correct when lssn is 0 (New Machine)
+  * correct enforce command case of not reading.
+  * Add [giipAgentUIP](https://github.com/LowyShin/giipAgentUIP) agent using UiPath.
 * 1.8.0 Fix powershell execute script on powershell 2.0
 * 1.7.0 Trigger management function update. Now you can add action to triggered point by GUI.
 * 1.6.5 Change disk usage view method from raw data to KVS. see changed disk check scripts!

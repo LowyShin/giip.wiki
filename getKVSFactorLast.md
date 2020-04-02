@@ -1,6 +1,6 @@
 ## getKVStoJSON
 * API URL
- * https://giipasp.azurewebsites.net/api/kvs/factor/get?jsoncallback=?
+ * /api/kvs/factor/get?jsoncallback=?
 * Parameter
  * sk
    * Secret key by giip
@@ -22,7 +22,7 @@ sk="<your secret key>"
 
 # Send to API Server =========================================
 qs="sk=$sk&type=lssn&key=111&factor=DISKUSAGE&otype=json"
-APIURL="https://giipasp.azurewebsites.net/api/kvs/factor/get?$qs"
+APIURL="https://giipaspi04.azurewebsites.net/api/kvs/factor/get?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```
 

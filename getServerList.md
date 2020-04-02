@@ -62,7 +62,7 @@ sk="<your secret key>"
 
 # Send to API Server =========================================
 qs="sk=$sk"
-APIURL="https://giipasp.azurewebsites.net/API/lsvr/list?$qs"
+APIURL="https://giipaspi04.azurewebsites.net/api/lsvr/list?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```
 

@@ -21,7 +21,7 @@
 
 * Example (URL)
 ```bash
-https://giipasp.azurewebsites.net/api/kvs/flot/get?at=<your secret key>&type=lssn&key=70901&factor=CONNECTIONCOUNT&attrib=ESTABLISHED&otype=flot
+https://giipaspi04.azurewebsites.net/api/kvs/flot/get?at=<your secret key>&type=lssn&key=70901&factor=CONNECTIONCOUNT&attrib=ESTABLISHED&otype=flot
 ```
 * Example (Shell Script)
 ```shell
@@ -32,7 +32,7 @@ factor="<your KVS Factor>"
 attrib="<your KVS Attribute>"
 otype="flot"
 qs="at=$at&type=$type&key=$lssn&factor=$factor&attrib=$attrib&otype=$otype"
-wget "https://giipasp.azurewebsites.net/API/kvs/flot/get?$qs"
+wget "https://giipaspi04.azurewebsites.net/api/kvs/flot/get?$qs"
 ```
 
 * Example (PHP)
@@ -45,7 +45,7 @@ attrib="<your KVS Attribute>"
 otype="flot"
 qs="at=$at&type=$type&key=$lssn&factor=$factor&attrib=$attrib&otype=$otype"
 
-$url = "https://giipasp.azurewebsites.net/API/kvs/flot/get?$qs";
+$url = "https://giipaspi04.azurewebsites.net/api/kvs/flot/get?$qs";
 $curl = curl_init($url);
 $options = array(
   //HEADER

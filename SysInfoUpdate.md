@@ -39,6 +39,6 @@ cpunum=`cat /proc/cpuinfo | grep processor | wc -l`
 
 # Send to API Server =========================================
 qs="at=$at&lssn=$lssn&hn=$hn&mf=$mf&cpuname=$cpuname&cpunum=$cpunum&mem=$mem&os=$os&mfsn=$mfsn"
-APIURL="https://giipasp.azurewebsites.net/API/lsvr/sysinfo/update?$qs"
+APIURL="https://giipaspi04.azurewebsites.net/api/lsvr/sysinfo/update?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```

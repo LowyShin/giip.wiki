@@ -34,7 +34,7 @@ value="[{\"NIC Name\":\"eth0\",\"Out bound\":30000},{\"NIC Name\":\"eth1\",\"Out
 
 # Send to KVSAPI Server =========================================
 qs="sk=$sk&type=lssn&key=$lssn&factor=$factor&value=$valueJSON"
-lwAPIURL="https://giipasp.azurewebsites.net/api/kvs/put"
+lwAPIURL="https://giipaspi04.azurewebsites.net/api/kvs/put"
 if [ $CntProc > 0 ]; then
     curl -k -w '\n' "$lwAPIURL" --data "$qs" -XPOST
 fi
@@ -50,7 +50,7 @@ factor="NetworkTraffic";
 value="[{\"NIC Name\":\"eth0\",\"Out bound\":30000},{\"NIC Name\":\"eth1\",\"Out bound\":10000}]";
 qs="sk=$sk&type=$type&key=$lssn&factor=$factor&value=$valueJSON";
 
-$url = "https://giipasp.azurewebsites.net/api/kvs/put?$qs";
+$url = "https://giipaspi04.azurewebsites.net/api/kvs/put?$qs";
 $curl = curl_init($url);
 $options = array(
   //HEADER

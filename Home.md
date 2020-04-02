@@ -159,7 +159,7 @@ For token purchase, collaboration, token development (ERC20, ERC721, etc)
 * 20200329 Lowy ver 2.1.4
   * Arrange queued jobs display format
   * Support UiPath or WWF(Windows Workflow Foundation) xaml file
-  * Add giipAgentUIP for UiPath.
+  * Fix execution policy of giipAgentUIP
 * 20200309 Lowy
   * correct when lssn is 0 (New Machine)
   * correct enforce command case of not reading.

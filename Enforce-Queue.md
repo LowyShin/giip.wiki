@@ -1,7 +1,7 @@
 ### Specification
 
 * URI
-  * `https://giipasp.azurewebsites.net/API/cqe/force?sk=<sk>&mslsn=<mslsn>`
+  * `/api/cqe/force?sk=<sk>&mslsn=<mslsn>`
 * Input Parameter
   * sk
     * Secret Key

@@ -1,7 +1,7 @@
 ### Specification
 
 * URI
-  * `https://giipasp.azurewebsites.net/api/cqe/queue/listbylssn?sk=<secret key>&lssn=<lssn>`
+  * `/api/cqe/queue/listbylssn?sk=<secret key>&lssn=<lssn>`
 * Input Parameter
   * sk
     * Secret Key
@@ -34,7 +34,7 @@ lssn="<lssn>"
 
 # Send to API Server =========================================
 qs="sk=$sk&lssn=$lssn"
-APIURL="https://giipasp.azurewebsites.net/api/cqe/queue/listbylssn?$qs"
+APIURL="https://giipaspi04.azurewebsites.net/api/cqe/queue/listbylssn?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```
 

@@ -3,7 +3,7 @@
   * Get KVS factor data by datetime range
   * It maybe time out when you get too much data at once
 * API URL
-  * https://giipasp.azurewebsites.net/api/kvs/factor/get/range?jsoncallback=?
+  * /api/kvs/factor/get/range?jsoncallback=?
 * Parameter
   * sk
     * Secret key by giip
@@ -35,6 +35,6 @@ endt="20180102"
 
 # Send to API Server =========================================
 qs="sk=$sk&type=lssn&key=$key&factor=$factor&stdt=$stdt&endt=$endt&otype=json"
-APIURL="https://giipasp.azurewebsites.net/api/kvs/factor/get/range?$qs"
+APIURL="https://giipaspi04.azurewebsites.net/api/kvs/factor/get/range?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```
