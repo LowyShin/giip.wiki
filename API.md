@@ -8,8 +8,9 @@
 * [[SysInfoUpdate]] : You can get logical server detail information.
 
 ## CQE (Command Queue Engine)
-* [[Queue List]] : You can get queue list of logical server server.
-* [[Enforce Queue]] : You can push your queue to logical server immediately.
+* [[Queue List]] : You can get queue list of logical machine.
+* [[Add Queue to Machine]] : Add queue to logical machine.
+* [[Enforce Queue]] : You can push your queue to logical machine immediately.
 
 ## KVS API
 * [[KVS put API]]
