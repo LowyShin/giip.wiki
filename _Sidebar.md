@@ -1,4 +1,4 @@
-Service Page : http://giipasp.littleworld.net
+Service Page : http://giipasp.azurewebsites.net
 
 [[Home]]
 
