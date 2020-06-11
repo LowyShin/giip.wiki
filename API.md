@@ -3,6 +3,13 @@
 * Base URL : https://giipasp.azurewebsites.net
   * If you does not use api domain, it return no response.
 
+## Authentication
+
+* giip API works no ID / PW authentication.
+* You may call API with Secret Key and resource code.
+  * See [Secret Key](https://github.com/LowyShin/giip/wiki/Quick-Start-Manual#5-add-secret-key).
+* When you feel Secret Key was known to others, You may change on the web console and block all automation works using old secret key.
+
 ## Basic System API
 * [[getServerList]] : You can get logical server list.
 * [[SysInfoUpdate]] : You can get logical server detail information.
