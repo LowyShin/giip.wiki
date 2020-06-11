@@ -36,7 +36,12 @@ This ecosystem can be used in any IT outsourcing. In this way, we find a way to 
 
 If you need engineers or want to be an engineer, please contact us!
 
-# giip is RPA engine
+# giip is RPA orchestration engine
+
+We can control mixed RPA tools such like UiPath and Other RPA tools and server side scripts.
+It means you may control not only Windows machine but all scriptable machine and using exist your own script.
+
+You may create your own RPA dashboard does not locked up any RPA solutions and services. even if you may leave giip almost no efforts!
 
 We opened wiki in github to share knowledge and scripts for giip.
 
