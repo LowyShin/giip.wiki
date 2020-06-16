@@ -1,5 +1,9 @@
 ### Version History
 
+* 2.1.5
+  * Change Dashboard
+  * Change Scheduled job list format
+  * fix some minor bugs
 * 2.1.4
   * Arrange queued jobs display format
   * Support UiPath or WWF(Windows Workflow Foundation) xaml file
