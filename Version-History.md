@@ -3,6 +3,8 @@
 * 2.1.5
   * Change Dashboard
   * Change Scheduled job list format
+  * Change name of Customer to Project
+  * fix set default payment user and project admin when add project
   * fix some minor bugs
 * 2.1.4
   * Arrange queued jobs display format
