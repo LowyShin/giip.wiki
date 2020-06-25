@@ -26,6 +26,8 @@ It means you may control not only Windows machine but all scriptable machine and
 
 You can see how many times saved by your RPA robots on dashboard.
 
+![reduced workload](https://github.com/LowyShin/giip/blob/gh-pages/images/v2/giip-ss-reducedworkload.png)
+
 You may create your own RPA dashboard does not locked up any RPA solutions and services. even if you may leave giip almost no efforts!
 
 We opened wiki in github to share knowledge and scripts for giip.
