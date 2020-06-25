@@ -17,11 +17,6 @@ Then many server works reduce time, and server engineers share their knowledge a
 Can you collaborate with me?
 
 
-![giip Token Economy][giiptokeneconomy]
-
-[giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
-
-
 # giip is RPA orchestration engine
 
 ![giip dashboard](https://github.com/LowyShin/giip/blob/gh-pages/images/v2/giip-ss-dash20200625-01.png)
@@ -137,6 +132,10 @@ Please contact giip for any inquiry, partner, or advertisement.
 [Contact Us](https://github.com/LowyShin/giip/wiki/Contact-Us)
 
 ## GIIP ecosystem
+
+![giip Token Economy][giiptokeneconomy]
+
+[giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
 
 Clients want more works to be done with lower budget. Engineers want fair price for their work. Over this intense tug of war, legal trouble happens sometimes. How do we fill this gap? 
 
