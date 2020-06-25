@@ -5,6 +5,12 @@ Documentation :
   * Japanses : https://github.com/LowyShin/giipdoc-ja/wiki
   * Korean : https://github.com/LowyShin/giipdoc-ko/wiki
 
+Samples
+  * Scripts : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
+  * [giipAgentLinux](https://github.com/LowyShin/giipAgentLinux)
+  * [giipAgentWindows](https://github.com/LowyShin/giipAgentWin)
+  * [giipAgentUiPath](https://github.com/LowyShin/giipAgentUIP)
+
 ***
 
 # Concept of giip
@@ -31,10 +37,6 @@ You can see how many times saved by your RPA robots on dashboard.
 You may create your own RPA dashboard does not locked up any RPA solutions and services. even if you may leave giip almost no efforts!
 
 We opened wiki in github to share knowledge and scripts for giip.
-
-Wiki in English : https://github.com/LowyShin/giip/wiki (giip related operation scripts can be found here)
-
-Wiki in Japanese: https://github.com/LowyShin/giipdoc-ja/wiki
 
 ## Overview
 
