@@ -1,6 +1,6 @@
 ## Fully automate servers, robots, IoT by giip.
 
-* Go to giip service Page : http://giipweb.littleworld.net
+* Go to giip service Page : http://giipasp.azurewebsites.net
 * Documentation : https://github.com/LowyShin/giip/wiki
 * Sample automation scripts : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
 
@@ -8,9 +8,9 @@
 
 See more : https://github.com/LowyShin/giip/wiki
 
+* GIIP Token Etherscan : https://etherscan.io/token/0x33be026eff080859eb9dfff6029232b094732c52
 * Token exchanges : https://tokenjar.io/GIIP
 * Token exchanges manual : https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416-141149519
-* GIIP Token Etherscan : https://etherscan.io/token/0x33be026eff080859eb9dfff6029232b094732c52
 
 If you want get GIIP, contact us any time!
 
