@@ -7,9 +7,10 @@ Documentation :
 
 Samples
   * Scripts : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
-  * [giipAgentLinux](https://github.com/LowyShin/giipAgentLinux)
-  * [giipAgentWindows](https://github.com/LowyShin/giipAgentWin)
-  * [giipAgentUiPath](https://github.com/LowyShin/giipAgentUIP)
+  * [giipAgent for UiPath](https://github.com/LowyShin/giipAgentUIP)
+  * [giipAgent for Linux](https://github.com/LowyShin/giipAgentLinux)
+  * [giipAgent for Windows](https://github.com/LowyShin/giipAgentWin)
+`note: you may freely change or rebuild agent by giip agent source.`
 
 ***
 
