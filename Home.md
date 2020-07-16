@@ -1,4 +1,4 @@
-Service Page : http://giipweb.littleworld.net
+Service Page : https://giipasp.azurewebsites.net/
 
 Documentation : 
   * English : https://github.com/LowyShin/giip/wiki
@@ -117,7 +117,7 @@ See also, https://www.slideshare.net/LowyShin/giip-engine-open-source-revolution
 You can create scripts with your system operation knowhow and sell them. 
 If a simple backup script is 0.01USD per execution, and if customer execute once a day it would be 0.3USD per month. There are tools that are normally difficult to install/set up like MongoDB, or Hadoop, but you can easily install to your serves by selecting it from market place and deploying. You don’t need all knowledge but need only knowledge that helps your business, then for rest of it you can request other people who have experience with low price. The most suitable system operation tools for global business will be provided. For system engineers, you used to be paid for hours that you worked, but now once you upload your knowhow you can create unlimited value.
 
-Marketplace : http://giipweb.littleworld.net/view/SMAHTML/MPScriptList.asp
+Marketplace : https://giipasp.azurewebsites.net//view/SMAHTML/MPScriptList.asp
 
 ## MLE(Machine Learning Engine)
 

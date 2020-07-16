@@ -1,19 +1,19 @@
 ## getKVStoJSON
 * API URL
- * /api/kvs/factor/get?jsoncallback=?
+  * `/api/kvs/factor/get?jsoncallback=?`
 * Parameter
- * sk
-   * Secret key by giip
- * type
-   * fixed value "lssn"
- * key
-   * Server Number by giip
- * factor
-   * KVS Factor
-    * ex) MYSQLCHAINLOCK
- * otype
-   * Output type
-    * ex) json
+  * sk
+    * Secret key by giip
+  * type
+    * fixed value "lssn"
+  * key
+    * Server Number by giip
+  * factor
+    * KVS Factor
+      * ex) MYSQLCHAINLOCK
+  * otype
+    * Output type
+      * ex) json
 
 ### example
 ```shell
