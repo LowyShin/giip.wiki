@@ -5,6 +5,14 @@ Documentation :
   * Japanses : https://github.com/LowyShin/giipdoc-ja/wiki
   * Korean : https://github.com/LowyShin/giipdoc-ko/wiki
 
+Samples
+  * Scripts : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
+  * [giipAgent for UiPath](https://github.com/LowyShin/giipAgentUIP)
+  * [giipAgent for Linux](https://github.com/LowyShin/giipAgentLinux)
+  * [giipAgent for Windows](https://github.com/LowyShin/giipAgentWin)
+
+`note: you may freely change or rebuild agent by giip agent source.`
+
 ***
 
 # Concept of giip
@@ -17,37 +25,20 @@ Then many server works reduce time, and server engineers share their knowledge a
 Can you collaborate with me?
 
 
-![giip Token Economy][giiptokeneconomy]
-
-[giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
-
-# GIIP ecosystem
-
-Clients want more works to be done with lower budget. Engineers want fair price for their work. Over this intense tug of war, legal trouble happens sometimes. How do we fill this gap? 
-
-GIIP takes this into consideration and helps satisfy both sides. 
-
-Clients order the work with their budget. GIIP receives the order when the budget is reasonable. Engineers complete the work, and get paid with GIIP token.
-
-Engineers can sell GIIP token to giip, and giip uses part of our earning to buy GIIP token. 
-Engineers can sell GIIP token with lower price to get cash sooner, or sell according to giip growth to earn more. 
-
-This ecosystem can be used in any IT outsourcing. In this way, we find a way to compromise even when clients' budget and engineers' expectation are a bit different. 
-
-If you need engineers or want to be an engineer, please contact us!
-
 # giip is RPA orchestration engine
+
+![giip dashboard](https://github.com/LowyShin/giip/blob/gh-pages/images/v2/giip-ss-dash20200625-01.png)
 
 We can control mixed RPA tools such like UiPath and Other RPA tools and server side scripts.
 It means you may control not only Windows machine but all scriptable machine and using exist your own script.
 
+You can see how many times saved by your RPA robots on dashboard.
+
+![reduced workload](https://github.com/LowyShin/giip/blob/gh-pages/images/v2/giip-ss-reducedworkload.png)
+
 You may create your own RPA dashboard does not locked up any RPA solutions and services. even if you may leave giip almost no efforts!
 
 We opened wiki in github to share knowledge and scripts for giip.
-
-Wiki in English : https://github.com/LowyShin/giip/wiki (giip related operation scripts can be found here)
-
-Wiki in Japanese: https://github.com/LowyShin/giipdoc-ja/wiki
 
 ## Overview
 
@@ -146,6 +137,24 @@ Please contact giip for any inquiry, partner, or advertisement.
 
 [Contact Us](https://github.com/LowyShin/giip/wiki/Contact-Us)
 
+## GIIP ecosystem
+
+![giip Token Economy][giiptokeneconomy]
+
+[giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
+
+Clients want more works to be done with lower budget. Engineers want fair price for their work. Over this intense tug of war, legal trouble happens sometimes. How do we fill this gap? 
+
+GIIP takes this into consideration and helps satisfy both sides. 
+
+Clients order the work with their budget. GIIP receives the order when the budget is reasonable. Engineers complete the work, and get paid with GIIP token.
+
+Engineers can sell GIIP token to giip, and giip uses part of our earning to buy GIIP token. 
+Engineers can sell GIIP token with lower price to get cash sooner, or sell according to giip growth to earn more. 
+
+This ecosystem can be used in any IT outsourcing. In this way, we find a way to compromise even when clients' budget and engineers' expectation are a bit different. 
+
+If you need engineers or want to be an engineer, please contact us!
 
 ## Token Sales
 

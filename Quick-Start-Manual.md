@@ -10,10 +10,9 @@ This document is for using giip service as user.
 ### 2. Click Start button
   * Register user when you are not have account.
 
-### 3. Add customer
-  * `Environment > Customers > Add Customer`
-  * Customer is unit of management group, not real customer
-  * If you have many independant services on one company, you may seperate every customer.
+### 3. Add Project
+  * `Environment > Projects > Add Project`
+  * Add your project. You may manage permission each project to other member.
 
 ### 4. Add Service
   * `Environment > Services > Add Service`
@@ -27,15 +26,15 @@ This document is for using giip service as user.
   * You can not `recover secret key` when you do `re-generate` it. Be careful!
   * Secret key is key for giip automation. If you seems to use other peoples, you may block by regenerate it.
 
-### 6. Add Server
-  * `Infrastructure > Logical Servers > Add Server`
-  * You may generate by your server using giipAgent.
+### 6. Add Machine
+  * `Infrastructure > Logical Machine > Add Machine`
+  * You may generate by your machine using giipAgent.
     * Fill sk `giipAgent.cnf` manually.(you can find on `Environment > Services` )
     * Fill lssn to `0`
-    * execute giipAgent, then you can find lssn is changed, and you can see on giip web manager on your `logical servers`
+    * execute giipAgent, then you can find lssn is changed, and you can see on giip web manager on your `logical machine`
 
-### 7. Download giipAgent to your server
-  * Connect ssh to your server.
+### 7. Download giipAgent to your machine
+  * Connect ssh/rdp to your machine.
   * Download giipAgent
     * Linux/UNIX : `git clone https://github.com/LowyShin/giipAgentLinux.git`
     * Windows : `git clone https://github.com/LowyShin/giipAgentWin.git`
@@ -43,6 +42,7 @@ This document is for using giip service as user.
     * Linux : `sudo sh giipcronreg.sh`
     * Windows : add system scheduler `giipAgent.wsf` every 1 min.
       * If you using ahk(Auto Hot Key), add `giipAgent.ahk` to Startup group.
+  * You may change agent source when blocked by gateway or kerberos security environment.
 
 ### 8. Add Script
   * `Automation > Script Repository > Add Script`

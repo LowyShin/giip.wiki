@@ -65,6 +65,9 @@
 * putty (SSH, install & non-install version)
   * https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
+* Ezis - Oracle, MySQL Monitoring tool
+  * https://www.ezis.cloud/
+
 ## co-work, groupware
 
 * trello - ticket management
