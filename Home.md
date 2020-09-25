@@ -32,6 +32,21 @@ Can you collaborate with me?
 We can control mixed RPA tools such like UiPath and Other RPA tools and server side scripts.
 It means you may control not only Windows machine but all scriptable machine and using exist your own script.
 
+### Support Tools
+
+* xaml : UiPath(Https://uipath.com)
+* xaml : Microsoft WWF(Windows Workflow Foundation)
+* ahk : Auto Hot Key(https://autohotkey.com)
+* wsf : Wscript
+* vbs : Visual Basic
+* bat : Windows Batch
+* ps1 : Powershell
+* sh : Linux Scripts(Bash, C Shell)
+* pl : Perl
+* py : Python
+* rb : Ruby
+* php : PHP
+
 You can see how many times saved by your RPA robots on dashboard.
 
 ![reduced workload](https://github.com/LowyShin/giip/blob/gh-pages/images/v2/giip-ss-reducedworkload.png)
