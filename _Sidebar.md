@@ -34,6 +34,9 @@ Service Page : http://giipasp.azurewebsites.net
 
 * [[Version History]]
 * [[Other Languages]]
+  * [English](https://github.com/LowyShin/giip/wiki)
+  * [日本語](https://github.com/LowyShin/giip-ja/wiki)
+  * [한국어](https://github.com/LowyShin/giip-ko/wiki)
 
 ----
 
