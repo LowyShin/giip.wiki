@@ -1,4 +1,7 @@
 ### Version History
+* 2.1.6
+  * cut 500 over scripts the quick add job function on server detail page
+  * small changes dashboard on cost efficiency indicator
 * 2.1.5
   * Change Dashboard format
   * Indicate to dashboard that reduced human workload
