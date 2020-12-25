@@ -1,7 +1,7 @@
 ### Specification
 
 * URI
-  * `/api/cqe/queue/listbylssn?sk=<secret key>&lssn=<lssn>`
+  * `/api/cqe/queue/listbylssn`
 * Input Parameter
   * sk
     * Secret Key
