@@ -1,10 +1,6 @@
 ## Fully automate servers, robots, IoT by giip.
 
-<<<<<<< HEAD
 * Go to giip service Page : https://giipasp.azurewebsites.net/
-=======
-* Go to giip service Page : http://giipasp.azurewebsites.net
->>>>>>> 483fd46474bc133e066c1d46bcb41219b8575a58
 * Documentation : https://github.com/LowyShin/giip/wiki
 * Sample automation scripts : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
 
