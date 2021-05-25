@@ -13,6 +13,7 @@
 ## Basic System API
 * [[getServerList]] : You can get logical server list.
 * [[SysInfoUpdate]] : You can get logical server detail information.
+* [[AddLogicalMachine]] : Add logical machine.
 
 ## CQE (Command Queue Engine)
 * [[Queue List]] : You can get queue list of logical machine.
