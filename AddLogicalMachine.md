@@ -9,21 +9,20 @@
   * sk varchar(100)
     * Secret Key from giip Secret key management page.
   * lssn varchar(100)
-    * Put lssn logical server identity number.
-      * You can see from logical server detail page.
+    * `0`
   * hn varchar(32)
     * Hostname
   * os nvarchar(200)
     * OS name and version from os information
   * df fixed
-    * keep character `os` 
+    * `os` 
   * sv nvarchar(10)
     * script version
 
 * Example (Shell Script)
 ```shell
 sk="<secret key from your service>"
-lssn="<logical server sn>"
+lssn="0"
 hn=`hostname`
 sv="1.72"
 os=`cat /etc/redhat-release`
