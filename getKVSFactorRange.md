@@ -21,8 +21,10 @@
     * End date
     * ex) YYYYMMDD
   * otype
-    * Output type
-    * ex) json
+    * Output type : 
+      * csv : csv format
+      * json : json table format for jstable or jsgraph
+      * org : original data
 
 ### example
 ```shell
