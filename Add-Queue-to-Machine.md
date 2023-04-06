@@ -8,7 +8,7 @@
   * lssn
     * Logical server serial number
   * mssn
-    * Queue serial number
+    * Queue serial number from your Queue list
   * interval
     * execute interval(minute, >= 1)
   * repeat
