@@ -18,7 +18,7 @@
     * `on` : active. it will be run after `startdate`.
     * ` ` : inactive. it is not run any condition.
   * startdate
-    * `yyyy/MM/dd HH:mm:ss` : if wrong format, it can not registered.
+    * `yyyy/MM/dd HH:mm:ss` : if wrong format, it can not be registered.
 * Output Value
   * RstVal
     * 200 : success
