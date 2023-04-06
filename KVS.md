@@ -1,4 +1,4 @@
-[ko](https://github.com/LowyShin/giipdoc-ko/wiki/KVS) 
+[⇒KVS[ko]](https://github.com/LowyShin/giipdoc-ko/wiki/KVS) 
 
 ### Intro
 
