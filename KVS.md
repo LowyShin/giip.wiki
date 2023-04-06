@@ -1,3 +1,5 @@
+[ko](https://github.com/LowyShin/giipdoc-ko/wiki/KVS) 
+
 ### Intro
 
 You can put any information into giip KVS through RESTful API.
