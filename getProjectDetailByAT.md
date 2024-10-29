@@ -1,0 +1,35 @@
+### Specification
+
+* URI
+  * /project/detail
+* Input Parameter
+  * at
+  * cSn
+* Output Value
+  * CSn
+  * CCode
+  * CName
+  * CAddrZip
+  * CAddr
+  * CTel
+  * CFax
+  * CURL
+  * CNote
+  * cDeldt
+  * cRegdt
+  * CntCgsn
+  * CntLsvr
+
+### example
+```shell
+# Get System Variables =========================================
+sk="<your secret key>"
+
+# Send to API Server =========================================
+qs="sk=$sk"
+APIURL="https://giipapi.azurewebsites.net/project/detail?$qs"
+wget "$APIURL" -O giipAPISYS.txt
+```
+
+### HTML Sample
+* https://github.com/LowyShin/giip/blob/gh-pages/CustomUI/giipLSvrList.html
