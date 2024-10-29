@@ -24,9 +24,10 @@
 ```shell
 # Get System Variables =========================================
 sk="<your secret key>"
+cSn="<cSn>"
 
 # Send to API Server =========================================
-qs="sk=$sk"
+qs="at=$sk&cSn=$cSn"
 APIURL="https://giipapi.azurewebsites.net/project/detail?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```
