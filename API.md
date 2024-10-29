@@ -15,6 +15,12 @@
 * [[SysInfoUpdate]] : You can get logical server detail information.
 * [[AddLogicalMachine]] : Add logical machine.
 
+## Project API
+* [[getProjectDetailByAT]] : You can get project detail information.
+* [[getProjectListByAT]] : You can get project list information.
+* [[createProjectByAT]] : You can create new project.
+* [[deleteProjectByAT]] : You can delete created project.
+
 ## CQE (Command Queue Engine)
 * [[Queue List]] : You can get queue list of logical machine.
 * [[Add Queue to Machine]] : Add queue to logical machine.
