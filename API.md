@@ -21,6 +21,14 @@
 * [[createProjectByAT]] : You can create new project.
 * [[deleteProjectByAT]] : You can delete created project.
 
+## Server API
+* [[getServerDetailByAT]] : You can get server detail information.
+* [[getServerList]] : You can get server list information.
+* [[getServerCustomList]] : You can get server list information.
+* [[createServerByAT]] : You can create new server.
+* [[updateServerByAT]] : You can update created server.
+* [[deleteServerByAT]] : You can delete created server.
+
 ## Script API
 * [[getScriptDetailByAT]] : You can get script detail information.
 * [[getScriptList]] : You can get script list information.
