@@ -6,19 +6,26 @@
   * at
   * cSn
 * Output Value
-  * CSn
-  * CCode
-  * CName
-  * CAddrZip
-  * CAddr
-  * CTel
-  * CFax
-  * CURL
-  * CNote
-  * cDeldt
-  * cRegdt
-  * CntCgsn
-  * CntLsvr
+  * 
+  * 
+  * 
+
+"msName": "SCMD20240624154530",
+"scdt": "2024-07-13T15:28:56.000Z",
+"active": 1,
+"interval": 15,
+"lastdate": "2024-07-13T15:13:56.000Z",
+"repeat": 2,
+"LSUsage": "test2_server_usage",
+"LSHostName": "test2_server_usage",
+"mssn": 6059,
+"lssn": 71196,
+"mslsn": 8013,
+"regdate": "2024-07-13T15:14:47.503Z",
+"CName": "refactoring-project-test",
+"uname": "deapark123@gmail.com",
+"uloginid": "deapark123@gmail.com",
+"q_flag": 0
 
 ### example
 ```shell
