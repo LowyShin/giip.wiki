@@ -2,6 +2,8 @@
 
 * URI
   * /project/list
+* Method
+  * GET
 * Input Parameter
   * at
 * Output Value
