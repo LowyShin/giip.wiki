@@ -2,6 +2,8 @@
 
 * URI
   * /script/list
+* Method
+  * GET
 * Input Parameter
   * at
   * cSn
