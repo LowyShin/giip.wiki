@@ -2,6 +2,8 @@
 
 * URI
   * /project/delete
+* Method
+  * DELETE
 * Input Parameter
   * at
   * cSn
