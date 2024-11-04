@@ -2,6 +2,8 @@
 
 * URI
   * /project/detail
+* Method
+  * GET
 * Input Parameter
   * at
   * cSn
