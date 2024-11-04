@@ -5,7 +5,6 @@
 * Input Parameter
   * at
   * cSn
-  * LSsn
 * Output Value
   * msName
   * scdt
