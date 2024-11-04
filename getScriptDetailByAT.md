@@ -1,10 +1,11 @@
 ### Specification
 
 * URI
-  * /project/detail
+  * /script/detail
 * Input Parameter
   * at
   * cSn
+  * LSsn
 * Output Value
   * msName
   * scdt
