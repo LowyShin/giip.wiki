@@ -1,7 +1,7 @@
 ### Specification
 
 * URI
-  * /script/detail
+  * /project/detail
 * Input Parameter
   * at
   * cSn
