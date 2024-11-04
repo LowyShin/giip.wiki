@@ -42,6 +42,10 @@
 * [[updateScriptByAT]] : You can update created script.
 * [[deleteScriptByAT]] : You can delete created script.
 
+## Queue API
+* [[getQueueItem]] : You can get queue detail information.
+* [[getQueueList]] : You can get queue list information.
+
 ## CQE (Command Queue Engine)
 * [[Queue List]] : You can get queue list of logical machine.
 * [[Add Queue to Machine]] : Add queue to logical machine.
