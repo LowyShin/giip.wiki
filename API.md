@@ -29,6 +29,12 @@
 * [[updateServerByAT]] : You can update created server.
 * [[deleteServerByAT]] : You can delete created server.
 
+## Service API
+* [[getServiceDetailByAT]] : You can get service detail information.
+* [[getServiceListByAT]] : You can get service list information.
+* [[createServiceByAT]] : You can create new service.
+* [[deleteServiceByAT]] : You can delete created service.
+
 ## Script API
 * [[getScriptDetailByAT]] : You can get script detail information.
 * [[getScriptList]] : You can get script list information.
