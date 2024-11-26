@@ -29,7 +29,7 @@ cSn="<cSn>"
 
 # Send to API Server =========================================
 qs="at=$sk&cSn=$cSn"
-APIURL="https://giipapi.azurewebsites.net/project/detail?$qs"
+APIURL="https://giipapi.azurewebsites.net/project/list?$qs"
 wget "$APIURL" -O giipAPISYS.txt
 ```
 
